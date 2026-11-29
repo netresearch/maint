@@ -38,11 +38,11 @@
     "prs_closed_unmerged": 76,
     "issues_total": 216,
     "releases": 60,
-    "release_downloads": 4195,
+    "release_downloads": 4196,
     "contributors": 47,
     "external_contributors": 40,
     "packagist_downloads": 0,
-    "ghcr_downloads": 814589,
+    "ghcr_downloads": 821855,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
@@ -53,28 +53,28 @@
     "prs_merged": 67,
     "releases": 3,
     "packagist_downloads": 0,
-    "ghcr_downloads": 208473
+    "ghcr_downloads": 208644
   },
   "traffic_14d": {
-    "clones_total": 6656,
-    "clones_unique": 543,
-    "views_total": 135,
-    "views_unique": 70,
+    "clones_total": 5829,
+    "clones_unique": 508,
+    "views_total": 157,
+    "views_unique": 67,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 13,
+        "count": 20,
         "uniques": 11
-      },
-      {
-        "referrer": "Google",
-        "count": 3,
-        "uniques": 3
       },
       {
         "referrer": "awesome-go.com",
         "count": 3,
         "uniques": 3
+      },
+      {
+        "referrer": "Google",
+        "count": 2,
+        "uniques": 2
       },
       {
         "referrer": "kagi.com",
@@ -101,26 +101,20 @@
       {
         "path": "/netresearch/ofelia",
         "title": "Overview",
-        "count": 52,
-        "uniques": 38
+        "count": 55,
+        "uniques": 37
       },
       {
-        "path": "/netresearch/ofelia/issues",
-        "title": "/issues",
+        "path": "/netresearch/ofelia/blob/main/docs/CONFIGURATION.md",
+        "title": "/blob/main/docs/CONFIGURATION.md",
         "count": 5,
         "uniques": 4
       },
       {
         "path": "/netresearch/ofelia/blob/main/docs/jobs.md",
         "title": "/blob/main/docs/jobs.md",
-        "count": 5,
-        "uniques": 3
-      },
-      {
-        "path": "/netresearch/ofelia/blob/main/docs/CONFIGURATION.md",
-        "title": "/blob/main/docs/CONFIGURATION.md",
         "count": 4,
-        "uniques": 4
+        "uniques": 3
       },
       {
         "path": "/netresearch/ofelia/discussions",
@@ -129,8 +123,8 @@
         "uniques": 2
       },
       {
-        "path": "/netresearch/ofelia/blob/main/AGENTS.md",
-        "title": "/blob/main/AGENTS.md",
+        "path": "/netresearch/ofelia/blob/main/CONTRIBUTING.md",
+        "title": "/blob/main/CONTRIBUTING.md",
         "count": 3,
         "uniques": 3
       },
@@ -147,16 +141,22 @@
         "uniques": 3
       },
       {
-        "path": "/netresearch/ofelia/blob/main/docs/images/dashboard-light-dark.png",
-        "title": "/blob/main/docs/images/dashboard-light-dark.png",
+        "path": "/netresearch/ofelia/issues",
+        "title": "/issues",
         "count": 3,
-        "uniques": 3
+        "uniques": 2
       },
       {
-        "path": "/netresearch/ofelia/blob/main/lint_results_current.txt",
-        "title": "/blob/main/lint_results_current.txt",
+        "path": "/netresearch/ofelia/tree/main/example",
+        "title": "/tree/main/example",
         "count": 3,
-        "uniques": 3
+        "uniques": 2
+      },
+      {
+        "path": "/netresearch/ofelia/blob/b5b9b65d6d199ffd73994d608243fcacae44610c/docs/CONFIGURATION.md",
+        "title": "/blob/b5b9b65d6d199ffd73994d608243fcacae44610c/docs/CONFIGURATION.md",
+        "count": 3,
+        "uniques": 1
       }
     ]
   },
@@ -224,12 +224,12 @@
       {
         "package": "ofelia",
         "url": "https://github.com/netresearch/ofelia/pkgs/container/ofelia",
-        "total": 814589,
-        "thirty_day": 208473
+        "total": 821855,
+        "thirty_day": 208644
       }
     ],
-    "total": 814589,
-    "thirty_day": 208473
+    "total": 821855,
+    "thirty_day": 208644
   },
   "dependents": {
     "repositories": 0,

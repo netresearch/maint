@@ -32,7 +32,7 @@
     "release_downloads": 0,
     "contributors": 5,
     "external_contributors": 3,
-    "packagist_downloads": 343472,
+    "packagist_downloads": 343558,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -43,21 +43,39 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 6041,
+    "packagist_downloads": 5982,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 61,
-    "clones_unique": 18,
-    "views_total": 2,
-    "views_unique": 2,
-    "top_referrers": [],
+    "clones_total": 58,
+    "clones_unique": 16,
+    "views_total": 5,
+    "views_unique": 3,
+    "top_referrers": [
+      {
+        "referrer": "github.com",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
     "top_paths": [
       {
         "path": "/netresearch/dhl-module-shipping-core/releases",
         "title": "/releases",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "path": "/netresearch/dhl-module-shipping-core",
+        "title": "Overview",
+        "count": 2,
+        "uniques": 1
+      },
+      {
+        "path": "/netresearch/dhl-module-shipping-core/issues",
+        "title": "/issues",
+        "count": 1,
+        "uniques": 1
       }
     ]
   },
@@ -96,9 +114,9 @@
   ],
   "packagist": {
     "name": "dhl/module-shipping-core",
-    "total": 343472,
-    "monthly": 6041,
-    "daily": 203,
+    "total": 343558,
+    "monthly": 5982,
+    "daily": 83,
     "url": "https://packagist.org/packages/dhl/module-shipping-core"
   },
   "ghcr": null,

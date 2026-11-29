@@ -34,7 +34,7 @@
     "stars": 66,
     "forks": 9,
     "watchers": 3,
-    "network": 1710,
+    "network": 1709,
     "open_issues_plus_prs": 11,
     "commits": 1001,
     "issues_open": 10,
@@ -49,33 +49,33 @@
     "external_contributors": 34,
     "packagist_downloads": 0,
     "ghcr_downloads": 0,
-    "dependents_repos": 75,
+    "dependents_repos": 76,
     "dependents_packages": 99
   },
   "recent_30d": {
-    "commits": 280,
-    "issues_opened": 17,
-    "prs_opened": 46,
+    "commits": 275,
+    "issues_opened": 12,
+    "prs_opened": 44,
     "prs_merged": 44,
     "releases": 1,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2567,
-    "clones_unique": 309,
-    "views_total": 511,
-    "views_unique": 89,
+    "clones_total": 2695,
+    "clones_unique": 336,
+    "views_total": 514,
+    "views_unique": 83,
     "top_referrers": [
-      {
-        "referrer": "Google",
-        "count": 25,
-        "uniques": 18
-      },
       {
         "referrer": "github.com",
         "count": 25,
         "uniques": 15
+      },
+      {
+        "referrer": "Google",
+        "count": 24,
+        "uniques": 17
       },
       {
         "referrer": "Bing",
@@ -88,17 +88,17 @@
         "uniques": 2
       },
       {
+        "referrer": "teams.public.onecdn.static.microsoft",
+        "count": 2,
+        "uniques": 2
+      },
+      {
         "referrer": "pkg.go.dev",
         "count": 2,
         "uniques": 1
       },
       {
         "referrer": "support.sailpoint.com",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "referrer": "teams.public.onecdn.static.microsoft",
         "count": 1,
         "uniques": 1
       }
@@ -108,37 +108,31 @@
         "path": "/netresearch/go-cron/pulls",
         "title": "/pulls",
         "count": 101,
-        "uniques": 6
+        "uniques": 5
       },
       {
         "path": "/netresearch/go-cron",
         "title": "Overview",
-        "count": 93,
-        "uniques": 45
+        "count": 87,
+        "uniques": 40
       },
       {
         "path": "/netresearch/go-cron/pull/494",
         "title": "/pull/494",
-        "count": 53,
+        "count": 55,
         "uniques": 2
+      },
+      {
+        "path": "/netresearch/go-cron/issues",
+        "title": "/issues",
+        "count": 32,
+        "uniques": 6
       },
       {
         "path": "/netresearch/go-cron/pull/496",
         "title": "/pull/496",
         "count": 31,
         "uniques": 2
-      },
-      {
-        "path": "/netresearch/go-cron/issues",
-        "title": "/issues",
-        "count": 30,
-        "uniques": 7
-      },
-      {
-        "path": "/netresearch/go-cron/pull/487",
-        "title": "/pull/487",
-        "count": 16,
-        "uniques": 3
       },
       {
         "path": "/netresearch/go-cron/pull/492",
@@ -151,6 +145,12 @@
         "title": "/pull/489",
         "count": 12,
         "uniques": 1
+      },
+      {
+        "path": "/netresearch/go-cron/pull/487",
+        "title": "/pull/487",
+        "count": 10,
+        "uniques": 2
       },
       {
         "path": "/netresearch/go-cron/issues/495",
@@ -227,11 +227,11 @@
   "packagist": null,
   "ghcr": null,
   "dependents": {
-    "repositories": 75,
+    "repositories": 76,
     "packages": 99,
     "url": "https://github.com/netresearch/go-cron/network/dependents"
   },
-  "estimated_downstream_reach": 755,
-  "blast_radius": 755,
+  "estimated_downstream_reach": 757,
+  "blast_radius": 757,
   "archived": false
 }

@@ -25,7 +25,7 @@
   "homepage": "https://netresearch.github.io/t3x-nr-llm/",
   "default_branch": "main",
   "created_at": "2025-12-22T23:35:44Z",
-  "pushed_at": "2026-11-28T03:21:21Z",
+  "pushed_at": "2026-11-29T02:22:10Z",
   "updated_at": "2026-11-12T16:41:13Z",
   "composer_name": "netresearch/nr-llm",
   "lifetime": {
@@ -33,47 +33,42 @@
     "forks": 2,
     "watchers": 2,
     "network": 2,
-    "open_issues_plus_prs": 10,
-    "commits": 5054,
-    "issues_open": 4,
+    "open_issues_plus_prs": 11,
+    "commits": 5084,
+    "issues_open": 5,
     "issues_closed": 167,
     "prs_open": 6,
-    "prs_merged": 1234,
+    "prs_merged": 1238,
     "prs_closed_unmerged": 47,
-    "issues_total": 171,
+    "issues_total": 172,
     "releases": 133,
     "release_downloads": 2335,
     "contributors": 7,
     "external_contributors": 2,
-    "packagist_downloads": 89626,
+    "packagist_downloads": 90221,
     "ghcr_downloads": 0,
     "dependents_repos": 6,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 1200,
-    "issues_opened": 16,
+    "commits": 1217,
+    "issues_opened": 17,
     "prs_opened": 248,
-    "prs_merged": 241,
-    "releases": 47,
-    "packagist_downloads": 31809,
+    "prs_merged": 240,
+    "releases": 45,
+    "packagist_downloads": 30231,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 31626,
-    "clones_unique": 1203,
-    "views_total": 41,
-    "views_unique": 30,
+    "clones_total": 29503,
+    "clones_unique": 1105,
+    "views_total": 48,
+    "views_unique": 31,
     "top_referrers": [
       {
         "referrer": "github.com",
         "count": 5,
         "uniques": 4
-      },
-      {
-        "referrer": "netresearch.github.io",
-        "count": 2,
-        "uniques": 2
       },
       {
         "referrer": "Google",
@@ -84,14 +79,25 @@
         "referrer": "extensions.typo3.org",
         "count": 1,
         "uniques": 1
+      },
+      {
+        "referrer": "netresearch.github.io",
+        "count": 1,
+        "uniques": 1
       }
     ],
     "top_paths": [
       {
         "path": "/netresearch/t3x-nr-llm",
         "title": "Overview",
-        "count": 18,
-        "uniques": 14
+        "count": 20,
+        "uniques": 15
+      },
+      {
+        "path": "/netresearch/t3x-nr-llm/blob/main/composer.json",
+        "title": "/blob/main/composer.json",
+        "count": 3,
+        "uniques": 3
       },
       {
         "path": "/netresearch/t3x-nr-llm/blob/main/SECURITY_AUDIT.md",
@@ -100,8 +106,8 @@
         "uniques": 2
       },
       {
-        "path": "/netresearch/t3x-nr-llm/blob/main/composer.json",
-        "title": "/blob/main/composer.json",
+        "path": "/netresearch/t3x-nr-llm/releases/tag/v0.44.0",
+        "title": "/releases/tag/v0.44.0",
         "count": 2,
         "uniques": 2
       },
@@ -140,12 +146,6 @@
         "title": "/blob/main/CONTRIBUTING.md",
         "count": 1,
         "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr-llm/blob/main/Classes/Provider/GeminiProvider.php",
-        "title": "/blob/main/Classes/Provider/GeminiProvider.php",
-        "count": 1,
-        "uniques": 1
       }
     ]
   },
@@ -158,12 +158,12 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 4814,
+      "contributions": 4861,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 147,
+      "contributions": 149,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -194,9 +194,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-llm",
-    "total": 89626,
-    "monthly": 31809,
-    "daily": 2091,
+    "total": 90221,
+    "monthly": 30231,
+    "daily": 861,
     "url": "https://packagist.org/packages/netresearch/nr-llm"
   },
   "ghcr": null,
@@ -205,7 +205,7 @@
     "packages": 0,
     "url": "https://github.com/netresearch/t3x-nr-llm/network/dependents"
   },
-  "estimated_downstream_reach": 1427,
-  "blast_radius": 1427,
+  "estimated_downstream_reach": 1432,
+  "blast_radius": 1432,
   "archived": false
 }

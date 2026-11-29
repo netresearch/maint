@@ -19,7 +19,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-02-09T16:08:11Z",
-  "pushed_at": "2026-11-27T05:32:37Z",
+  "pushed_at": "2026-11-28T17:17:47Z",
   "updated_at": "2026-11-12T10:12:38Z",
   "composer_name": "netresearch/nr-passkeys-be",
   "lifetime": {
@@ -28,36 +28,36 @@
     "watchers": 1,
     "network": 1,
     "open_issues_plus_prs": 9,
-    "commits": 801,
+    "commits": 803,
     "issues_open": 7,
     "issues_closed": 8,
     "prs_open": 2,
-    "prs_merged": 192,
+    "prs_merged": 193,
     "prs_closed_unmerged": 11,
     "issues_total": 15,
     "releases": 28,
     "release_downloads": 250,
     "contributors": 6,
     "external_contributors": 1,
-    "packagist_downloads": 26466,
+    "packagist_downloads": 26569,
     "ghcr_downloads": 0,
     "dependents_repos": 3,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 138,
+    "commits": 140,
     "issues_opened": 6,
-    "prs_opened": 36,
-    "prs_merged": 33,
+    "prs_opened": 37,
+    "prs_merged": 34,
     "releases": 3,
-    "packagist_downloads": 6896,
+    "packagist_downloads": 6728,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 8495,
-    "clones_unique": 400,
-    "views_total": 29,
-    "views_unique": 11,
+    "clones_total": 8771,
+    "clones_unique": 403,
+    "views_total": 28,
+    "views_unique": 10,
     "top_referrers": [
       {
         "referrer": "extensions.typo3.org",
@@ -72,22 +72,16 @@
     ],
     "top_paths": [
       {
-        "path": "/netresearch/t3x-nr-passkeys-be/blob/main/docs/adr/0002-no-rpid-aware-enforcement.md",
-        "title": "/blob/main/docs/adr/0002-no-rpid-aware-enforcement.md",
-        "count": 4,
-        "uniques": 4
-      },
-      {
         "path": "/netresearch/t3x-nr-passkeys-be",
         "title": "Overview",
-        "count": 4,
-        "uniques": 3
+        "count": 5,
+        "uniques": 4
       },
       {
         "path": "/netresearch/t3x-nr-passkeys-be/pull/195",
         "title": "/pull/195",
-        "count": 4,
-        "uniques": 2
+        "count": 5,
+        "uniques": 3
       },
       {
         "path": "/netresearch/t3x-nr-passkeys-be/blob/main/Tests/Functional/Service/Fixtures/tx_nrpasskeysbe_credential.csv",
@@ -130,6 +124,12 @@
         "title": "/blob/main/Tests/E2E/admin-dashboard.spec.ts",
         "count": 1,
         "uniques": 1
+      },
+      {
+        "path": "/netresearch/t3x-nr-passkeys-be/blob/main/docs/adr/0002-no-rpid-aware-enforcement.md",
+        "title": "/blob/main/docs/adr/0002-no-rpid-aware-enforcement.md",
+        "count": 1,
+        "uniques": 1
       }
     ]
   },
@@ -147,7 +147,7 @@
     },
     {
       "login": "renovate[bot]",
-      "contributions": 25,
+      "contributions": 27,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -173,9 +173,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-passkeys-be",
-    "total": 26466,
-    "monthly": 6896,
-    "daily": 66,
+    "total": 26569,
+    "monthly": 6728,
+    "daily": 101,
     "url": "https://packagist.org/packages/netresearch/nr-passkeys-be"
   },
   "ghcr": null,
@@ -184,7 +184,7 @@
     "packages": 0,
     "url": "https://github.com/netresearch/t3x-nr-passkeys-be/network/dependents"
   },
-  "estimated_downstream_reach": 218,
-  "blast_radius": 218,
+  "estimated_downstream_reach": 219,
+  "blast_radius": 219,
   "archived": false
 }

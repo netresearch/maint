@@ -45,7 +45,7 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 54,
+    "commits": 52,
     "issues_opened": 0,
     "prs_opened": 23,
     "prs_merged": 22,
@@ -54,49 +54,61 @@
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3609,
-    "clones_unique": 391,
-    "views_total": 58,
-    "views_unique": 42,
+    "clones_total": 3460,
+    "clones_unique": 384,
+    "views_total": 78,
+    "views_unique": 46,
     "top_referrers": [
+      {
+        "referrer": "Google",
+        "count": 10,
+        "uniques": 9
+      },
       {
         "referrer": "github.com",
         "count": 10,
-        "uniques": 7
-      },
-      {
-        "referrer": "Google",
-        "count": 9,
         "uniques": 8
       },
       {
         "referrer": "search.brave.com",
-        "count": 1,
-        "uniques": 1
+        "count": 2,
+        "uniques": 2
       }
     ],
     "top_paths": [
       {
         "path": "/netresearch/docker-development-skill",
         "title": "Overview",
-        "count": 28,
-        "uniques": 23
+        "count": 32,
+        "uniques": 27
       },
       {
         "path": "/netresearch/docker-development-skill/tree/main/skills",
         "title": "/tree/main/skills",
+        "count": 5,
+        "uniques": 4
+      },
+      {
+        "path": "/netresearch/docker-development-skill/blob/main/skills/docker-development/SKILL.md",
+        "title": "/blob/main/skills/docker-development/SKILL.md",
+        "count": 4,
+        "uniques": 3
+      },
+      {
+        "path": "/netresearch/docker-development-skill/tree/main/skills/docker-development",
+        "title": "/tree/main/skills/docker-development",
+        "count": 3,
+        "uniques": 2
+      },
+      {
+        "path": "/netresearch/docker-development-skill/blob/main/AGENTS.md",
+        "title": "/blob/main/AGENTS.md",
         "count": 2,
         "uniques": 2
       },
       {
         "path": "/netresearch/docker-development-skill/blob/main/docs/ARCHITECTURE.md",
         "title": "/blob/main/docs/ARCHITECTURE.md",
-        "count": 2,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/docker-development-skill/blob/main/skills/docker-development/SKILL.md",
-        "title": "/blob/main/skills/docker-development/SKILL.md",
         "count": 2,
         "uniques": 1
       },
@@ -121,18 +133,6 @@
       {
         "path": "/netresearch/docker-development-skill/blob/2fa1f3642b6af1c3dd6c7e9ba4ab3359e9f17c77/skills/docker-development/references/compose-config-and-env.md",
         "title": "/blob/2fa1f3642b6af1c3dd6c7e9ba4ab3359e9f17c77/skills/docker-development/references/compose-config-and-env.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/docker-development-skill/blob/2fa1f3642b6af1c3dd6c7e9ba4ab3359e9f17c77/skills/docker-development/references/dind-testing-patterns.md",
-        "title": "/blob/2fa1f3642b6af1c3dd6c7e9ba4ab3359e9f17c77/skills/docker-development/references/dind-testing-patterns.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/docker-development-skill/blob/2fa1f3642b6af1c3dd6c7e9ba4ab3359e9f17c77/skills/docker-development/references/image-ca-trust.md",
-        "title": "/blob/2fa1f3642b6af1c3dd6c7e9ba4ab3359e9f17c77/skills/docker-development/references/image-ca-trust.md",
         "count": 1,
         "uniques": 1
       }

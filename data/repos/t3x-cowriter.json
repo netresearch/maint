@@ -19,7 +19,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2023-01-14T19:41:07Z",
-  "pushed_at": "2026-11-27T04:25:46Z",
+  "pushed_at": "2026-11-28T17:30:14Z",
   "updated_at": "2026-11-12T11:40:28Z",
   "composer_name": "netresearch/t3-cowriter",
   "lifetime": {
@@ -28,41 +28,41 @@
     "watchers": 5,
     "network": 1,
     "open_issues_plus_prs": 3,
-    "commits": 937,
+    "commits": 939,
     "issues_open": 1,
     "issues_closed": 20,
     "prs_open": 2,
-    "prs_merged": 262,
+    "prs_merged": 263,
     "prs_closed_unmerged": 20,
     "issues_total": 21,
     "releases": 74,
     "release_downloads": 736,
     "contributors": 14,
     "external_contributors": 9,
-    "packagist_downloads": 16567,
+    "packagist_downloads": 16631,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 251,
+    "commits": 196,
     "issues_opened": 0,
-    "prs_opened": 82,
-    "prs_merged": 80,
-    "releases": 30,
-    "packagist_downloads": 1883,
+    "prs_opened": 70,
+    "prs_merged": 70,
+    "releases": 24,
+    "packagist_downloads": 1835,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 4977,
-    "clones_unique": 415,
-    "views_total": 60,
-    "views_unique": 21,
+    "clones_total": 4592,
+    "clones_unique": 396,
+    "views_total": 55,
+    "views_unique": 19,
     "top_referrers": [
       {
         "referrer": "extensions.typo3.org",
-        "count": 14,
-        "uniques": 11
+        "count": 13,
+        "uniques": 10
       },
       {
         "referrer": "netresearch.github.io",
@@ -79,8 +79,8 @@
       {
         "path": "/netresearch/t3x-cowriter",
         "title": "Overview",
-        "count": 18,
-        "uniques": 13
+        "count": 17,
+        "uniques": 12
       },
       {
         "path": "/netresearch/t3x-cowriter/issues",
@@ -152,7 +152,7 @@
     },
     {
       "login": "renovate[bot]",
-      "contributions": 72,
+      "contributions": 74,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -198,9 +198,9 @@
   ],
   "packagist": {
     "name": "netresearch/t3-cowriter",
-    "total": 16567,
-    "monthly": 1883,
-    "daily": 146,
+    "total": 16631,
+    "monthly": 1835,
+    "daily": 125,
     "url": "https://packagist.org/packages/netresearch/t3-cowriter"
   },
   "ghcr": null,
@@ -209,7 +209,7 @@
     "packages": 0,
     "url": "https://github.com/netresearch/t3x-cowriter/network/dependents"
   },
-  "estimated_downstream_reach": 312,
-  "blast_radius": 312,
+  "estimated_downstream_reach": 313,
+  "blast_radius": 313,
   "archived": false
 }

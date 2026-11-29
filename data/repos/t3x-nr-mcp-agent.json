@@ -41,35 +41,40 @@
     "release_downloads": 2060,
     "contributors": 6,
     "external_contributors": 1,
-    "packagist_downloads": 4360,
+    "packagist_downloads": 4419,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 323,
+    "commits": 305,
     "issues_opened": 1,
     "prs_opened": 102,
     "prs_merged": 104,
-    "releases": 38,
-    "packagist_downloads": 1832,
+    "releases": 37,
+    "packagist_downloads": 1776,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 7156,
-    "clones_unique": 414,
-    "views_total": 25,
-    "views_unique": 12,
+    "clones_total": 6586,
+    "clones_unique": 391,
+    "views_total": 33,
+    "views_unique": 14,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 8,
+        "count": 6,
         "uniques": 5
       },
       {
         "referrer": "netresearch.github.io",
-        "count": 6,
-        "uniques": 5
+        "count": 5,
+        "uniques": 4
+      },
+      {
+        "referrer": "extensions.typo3.org",
+        "count": 4,
+        "uniques": 3
       },
       {
         "referrer": "github.com",
@@ -82,7 +87,7 @@
         "path": "/netresearch/t3x-nr-mcp-agent",
         "title": "Overview",
         "count": 19,
-        "uniques": 11
+        "uniques": 12
       },
       {
         "path": "/netresearch/t3x-nr-mcp-agent/releases",
@@ -91,8 +96,38 @@
         "uniques": 1
       },
       {
+        "path": "/netresearch/t3x-nr-mcp-agent/blob/91063eafd7b2386503d47efb9ff5695ed2bf7b56/composer.json",
+        "title": "/blob/91063eafd7b2386503d47efb9ff5695ed2bf7b56/composer.json",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/netresearch/t3x-nr-mcp-agent/blob/main/Classes/Tool/GuidedTool.php",
         "title": "/blob/main/Classes/Tool/GuidedTool.php",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/netresearch/t3x-nr-mcp-agent/blob/main/Documentation/Images/AgentDemo.gif",
+        "title": "/blob/main/Documentation/Images/AgentDemo.gif",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/netresearch/t3x-nr-mcp-agent/blob/main/Documentation/Installation/Index.rst",
+        "title": "/blob/main/Documentation/Installation/Index.rst",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/netresearch/t3x-nr-mcp-agent/blob/main/Documentation/Usage/Index.rst",
+        "title": "/blob/main/Documentation/Usage/Index.rst",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/netresearch/t3x-nr-mcp-agent/issues",
+        "title": "/issues",
         "count": 1,
         "uniques": 1
       },
@@ -105,12 +140,6 @@
       {
         "path": "/netresearch/t3x-nr-mcp-agent/tree/main/Classes/Controller",
         "title": "/tree/main/Classes/Controller",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr-mcp-agent/tree/main/Classes/Tool",
-        "title": "/tree/main/Classes/Tool",
         "count": 1,
         "uniques": 1
       }
@@ -156,9 +185,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-mcp-agent",
-    "total": 4360,
-    "monthly": 1832,
-    "daily": 146,
+    "total": 4419,
+    "monthly": 1776,
+    "daily": 121,
     "url": "https://packagist.org/packages/netresearch/nr-mcp-agent"
   },
   "ghcr": null,
