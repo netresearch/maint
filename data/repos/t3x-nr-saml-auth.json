@@ -40,17 +40,17 @@
   "recent_30d": {
     "commits": 46,
     "issues_opened": 0,
-    "prs_opened": 23,
+    "prs_opened": 22,
     "prs_merged": 22,
     "releases": 5,
     "packagist_downloads": 5,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2781,
-    "clones_unique": 179,
-    "views_total": 24,
-    "views_unique": 9,
+    "clones_total": 2880,
+    "clones_unique": 203,
+    "views_total": 23,
+    "views_unique": 8,
     "top_referrers": [
       {
         "referrer": "extensions.typo3.org",
@@ -73,12 +73,6 @@
       {
         "path": "/netresearch/t3x-nr-saml-auth/blob/main/CHANGELOG.md",
         "title": "/blob/main/CHANGELOG.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/t3x-nr-saml-auth/blob/main/README.md",
-        "title": "/blob/main/README.md",
         "count": 2,
         "uniques": 2
       },
@@ -115,6 +109,12 @@
       {
         "path": "/netresearch/t3x-nr-saml-auth/blob/main/Classes/Middleware/SingleLogoutSessionMiddleware.php",
         "title": "/blob/main/Classes/Middleware/SingleLogoutSessionMiddleware.php",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/netresearch/t3x-nr-saml-auth/blob/main/Classes/Service/SamlService.php",
+        "title": "/blob/main/Classes/Service/SamlService.php",
         "count": 1,
         "uniques": 1
       },

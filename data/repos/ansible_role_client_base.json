@@ -42,13 +42,13 @@
     "prs_merged": 0,
     "releases": 0,
     "packagist_downloads": 0,
-    "ghcr_downloads": 10
+    "ghcr_downloads": 2
   },
   "traffic_14d": {
     "clones_total": 45,
     "clones_unique": 33,
-    "views_total": 6,
-    "views_unique": 5,
+    "views_total": 7,
+    "views_unique": 6,
     "top_referrers": [],
     "top_paths": [
       {
@@ -62,6 +62,12 @@
         "title": "Overview",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "path": "/netresearch/ansible_role_client_base/actions/workflows/ghcr.yml",
+        "title": "/actions/workflows/ghcr.yml",
+        "count": 1,
+        "uniques": 1
       },
       {
         "path": "/netresearch/ansible_role_client_base/commits/main/requirements.txt",
@@ -101,11 +107,11 @@
         "package": "ansible_role_client_base",
         "url": "https://github.com/netresearch/ansible_role_client_base/pkgs/container/ansible_role_client_base",
         "total": 2559,
-        "thirty_day": 10
+        "thirty_day": 2
       }
     ],
     "total": 2559,
-    "thirty_day": 10
+    "thirty_day": 2
   },
   "dependents": {
     "repositories": 0,
