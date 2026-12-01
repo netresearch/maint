@@ -27,7 +27,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-11-25T07:26:55Z",
-  "pushed_at": "2026-11-27T14:26:03Z",
+  "pushed_at": "2026-11-30T12:06:35Z",
   "updated_at": "2026-11-11T07:42:20Z",
   "composer_name": null,
   "lifetime": {
@@ -35,52 +35,57 @@
     "forks": 9,
     "watchers": 3,
     "network": 1708,
-    "open_issues_plus_prs": 11,
-    "commits": 1001,
-    "issues_open": 10,
+    "open_issues_plus_prs": 12,
+    "commits": 1009,
+    "issues_open": 11,
     "issues_closed": 207,
     "prs_open": 1,
-    "prs_merged": 268,
+    "prs_merged": 269,
     "prs_closed_unmerged": 11,
-    "issues_total": 217,
+    "issues_total": 218,
     "releases": 23,
     "release_downloads": 250,
     "contributors": 37,
     "external_contributors": 34,
     "packagist_downloads": 0,
     "ghcr_downloads": 0,
-    "dependents_repos": 76,
-    "dependents_packages": 99
+    "dependents_repos": 77,
+    "dependents_packages": 100
   },
   "recent_30d": {
-    "commits": 236,
-    "issues_opened": 5,
+    "commits": 242,
+    "issues_opened": 6,
     "prs_opened": 34,
-    "prs_merged": 32,
+    "prs_merged": 33,
     "releases": 1,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2722,
-    "clones_unique": 346,
-    "views_total": 541,
-    "views_unique": 86,
+    "clones_total": 2501,
+    "clones_unique": 343,
+    "views_total": 544,
+    "views_unique": 89,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 30,
-        "uniques": 15
+        "count": 31,
+        "uniques": 16
       },
       {
         "referrer": "Google",
         "count": 24,
-        "uniques": 17
+        "uniques": 18
       },
       {
         "referrer": "Bing",
         "count": 4,
         "uniques": 3
+      },
+      {
+        "referrer": "pkg.go.dev",
+        "count": 3,
+        "uniques": 2
       },
       {
         "referrer": "awesome-go.com",
@@ -91,11 +96,6 @@
         "referrer": "teams.public.onecdn.static.microsoft",
         "count": 2,
         "uniques": 2
-      },
-      {
-        "referrer": "pkg.go.dev",
-        "count": 2,
-        "uniques": 1
       },
       {
         "referrer": "Baidu",
@@ -112,14 +112,14 @@
       {
         "path": "/netresearch/go-cron/pulls",
         "title": "/pulls",
-        "count": 100,
-        "uniques": 5
+        "count": 97,
+        "uniques": 4
       },
       {
         "path": "/netresearch/go-cron",
         "title": "Overview",
         "count": 94,
-        "uniques": 43
+        "uniques": 46
       },
       {
         "path": "/netresearch/go-cron/pull/494",
@@ -130,8 +130,8 @@
       {
         "path": "/netresearch/go-cron/issues",
         "title": "/issues",
-        "count": 32,
-        "uniques": 6
+        "count": 35,
+        "uniques": 8
       },
       {
         "path": "/netresearch/go-cron/pull/496",
@@ -146,15 +146,21 @@
         "uniques": 1
       },
       {
-        "path": "/netresearch/go-cron/pull/489",
-        "title": "/pull/489",
-        "count": 12,
-        "uniques": 1
-      },
-      {
         "path": "/netresearch/go-cron/issues/495",
         "title": "/issues/495",
         "count": 9,
+        "uniques": 1
+      },
+      {
+        "path": "/netresearch/go-cron/pull/489",
+        "title": "/pull/489",
+        "count": 9,
+        "uniques": 1
+      },
+      {
+        "path": "/netresearch/go-cron/pull/505",
+        "title": "/pull/505",
+        "count": 7,
         "uniques": 1
       },
       {
@@ -162,12 +168,6 @@
         "title": "/releases",
         "count": 6,
         "uniques": 6
-      },
-      {
-        "path": "/netresearch/go-cron/pull/498",
-        "title": "/pull/498",
-        "count": 6,
-        "uniques": 3
       }
     ]
   },
@@ -180,12 +180,12 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 665,
+      "contributions": 666,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "norman-abramovitz",
-      "contributions": 162,
+      "contributions": 169,
       "url": "https://github.com/norman-abramovitz"
     },
     {
@@ -232,11 +232,11 @@
   "packagist": null,
   "ghcr": null,
   "dependents": {
-    "repositories": 76,
-    "packages": 99,
+    "repositories": 77,
+    "packages": 100,
     "url": "https://github.com/netresearch/go-cron/network/dependents"
   },
-  "estimated_downstream_reach": 757,
-  "blast_radius": 757,
+  "estimated_downstream_reach": 761,
+  "blast_radius": 761,
   "archived": false
 }

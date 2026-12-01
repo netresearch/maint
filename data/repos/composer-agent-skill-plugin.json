@@ -39,7 +39,7 @@
     "release_downloads": 0,
     "contributors": 6,
     "external_contributors": 0,
-    "packagist_downloads": 32821,
+    "packagist_downloads": 32998,
     "ghcr_downloads": 0,
     "dependents_repos": 48,
     "dependents_packages": 0
@@ -50,14 +50,14 @@
     "prs_opened": 2,
     "prs_merged": 2,
     "releases": 0,
-    "packagist_downloads": 6639,
+    "packagist_downloads": 6776,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
     "clones_total": 198,
     "clones_unique": 82,
-    "views_total": 36,
-    "views_unique": 31,
+    "views_total": 28,
+    "views_unique": 24,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -90,24 +90,6 @@
         "uniques": 3
       },
       {
-        "path": "/netresearch/composer-agent-skill-plugin/blob/feat/universal-discovery-with-trust/docs/adr/002-trust-prompt-allow-plugins.md",
-        "title": "/blob/feat/universal-discovery-with-trust/docs/adr/002-trust-prompt-allow-plugins.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/composer-agent-skill-plugin/blob/feat/universal-discovery-with-trust/docs/adr/005-case-sensitive-glob-matching.md",
-        "title": "/blob/feat/universal-discovery-with-trust/docs/adr/005-case-sensitive-glob-matching.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/composer-agent-skill-plugin/blob/feat/universal-discovery-with-trust/docs/superpowers/plans/2026-05-01-universal-skill-discovery-with-trust.md",
-        "title": "/blob/feat/universal-discovery-with-trust/docs/superpowers/plans/2026-05-01-universal-skill-discovery-with-trust.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
         "path": "/netresearch/composer-agent-skill-plugin/issues",
         "title": "/issues",
         "count": 2,
@@ -120,14 +102,32 @@
         "uniques": 1
       },
       {
-        "path": "/netresearch/composer-agent-skill-plugin/blob/feat/universal-discovery-with-trust/docs/adr/003-pure-discovery-boundary-gate.md",
-        "title": "/blob/feat/universal-discovery-with-trust/docs/adr/003-pure-discovery-boundary-gate.md",
+        "path": "/netresearch/composer-agent-skill-plugin/blob/main/CHANGELOG.md",
+        "title": "/blob/main/CHANGELOG.md",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/composer-agent-skill-plugin/blob/feat/universal-discovery-with-trust/docs/adr/004-atomic-write-flock-persistence.md",
-        "title": "/blob/feat/universal-discovery-with-trust/docs/adr/004-atomic-write-flock-persistence.md",
+        "path": "/netresearch/composer-agent-skill-plugin/blob/main/examples/database-analyzer-skill/SKILL.md",
+        "title": "/blob/main/examples/database-analyzer-skill/SKILL.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/netresearch/composer-agent-skill-plugin/blob/main/phpstan.neon",
+        "title": "/blob/main/phpstan.neon",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/netresearch/composer-agent-skill-plugin/tree/cb730c356f6c83fa6de6f6969449b7cc536b8656/tests",
+        "title": "/tree/cb730c356f6c83fa6de6f6969449b7cc536b8656/tests",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/netresearch/composer-agent-skill-plugin/tree/main/tests",
+        "title": "/tree/main/tests",
         "count": 1,
         "uniques": 1
       }
@@ -173,9 +173,9 @@
   ],
   "packagist": {
     "name": "netresearch/composer-agent-skill-plugin",
-    "total": 32821,
-    "monthly": 6639,
-    "daily": 95,
+    "total": 32998,
+    "monthly": 6776,
+    "daily": 187,
     "url": "https://packagist.org/packages/netresearch/composer-agent-skill-plugin"
   },
   "ghcr": null,

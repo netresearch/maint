@@ -23,42 +23,42 @@
     "forks": 4,
     "watchers": 1,
     "network": 4,
-    "open_issues_plus_prs": 1,
+    "open_issues_plus_prs": 8,
     "commits": 1626,
-    "issues_open": 1,
-    "issues_closed": 14,
+    "issues_open": 8,
+    "issues_closed": 15,
     "prs_open": 0,
     "prs_merged": 681,
     "prs_closed_unmerged": 53,
-    "issues_total": 15,
+    "issues_total": 23,
     "releases": 27,
     "release_downloads": 911,
     "contributors": 9,
     "external_contributors": 3,
     "packagist_downloads": 0,
-    "ghcr_downloads": 39709,
+    "ghcr_downloads": 39722,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
     "commits": 65,
-    "issues_opened": 3,
+    "issues_opened": 11,
     "prs_opened": 27,
     "prs_merged": 27,
     "releases": 1,
     "packagist_downloads": 0,
-    "ghcr_downloads": 4710
+    "ghcr_downloads": 3920
   },
   "traffic_14d": {
-    "clones_total": 1993,
-    "clones_unique": 208,
-    "views_total": 185,
+    "clones_total": 1989,
+    "clones_unique": 226,
+    "views_total": 197,
     "views_unique": 81,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 44,
-        "uniques": 38
+        "count": 43,
+        "uniques": 37
       },
       {
         "referrer": "github.com",
@@ -80,8 +80,8 @@
       {
         "path": "/netresearch/ldap-manager",
         "title": "Overview",
-        "count": 64,
-        "uniques": 48
+        "count": 67,
+        "uniques": 49
       },
       {
         "path": "/netresearch/ldap-manager/issues",
@@ -102,22 +102,22 @@
         "uniques": 2
       },
       {
-        "path": "/netresearch/ldap-manager/blob/main/AGENTS.md",
-        "title": "/blob/main/AGENTS.md",
-        "count": 5,
+        "path": "/netresearch/ldap-manager/blob/main/docs/user-guide/configuration.md",
+        "title": "/blob/main/docs/user-guide/configuration.md",
+        "count": 7,
         "uniques": 5
       },
       {
         "path": "/netresearch/ldap-manager/tree/main/docs",
         "title": "/tree/main/docs",
-        "count": 5,
-        "uniques": 2
+        "count": 7,
+        "uniques": 3
       },
       {
-        "path": "/netresearch/ldap-manager/blob/main/docs/INDEX.md",
-        "title": "/blob/main/docs/INDEX.md",
-        "count": 4,
-        "uniques": 4
+        "path": "/netresearch/ldap-manager/blob/main/AGENTS.md",
+        "title": "/blob/main/AGENTS.md",
+        "count": 5,
+        "uniques": 5
       },
       {
         "path": "/netresearch/ldap-manager/blob/main/docs/assets/ldap_manager_user_detail.png",
@@ -126,16 +126,16 @@
         "uniques": 4
       },
       {
-        "path": "/netresearch/ldap-manager/blob/main/docs/user-guide/configuration.md",
-        "title": "/blob/main/docs/user-guide/configuration.md",
-        "count": 4,
-        "uniques": 4
+        "path": "/netresearch/ldap-manager/actions/workflows/check-template-drift.yml",
+        "title": "/actions/workflows/check-template-drift.yml",
+        "count": 3,
+        "uniques": 3
       },
       {
-        "path": "/netresearch/ldap-manager/tree/main/docs/assets",
-        "title": "/tree/main/docs/assets",
-        "count": 4,
-        "uniques": 2
+        "path": "/netresearch/ldap-manager/blob/main/docs/INDEX.md",
+        "title": "/blob/main/docs/INDEX.md",
+        "count": 3,
+        "uniques": 3
       }
     ]
   },
@@ -198,19 +198,19 @@
       {
         "package": "ldap-manager",
         "url": "https://github.com/netresearch/ldap-manager/pkgs/container/ldap-manager",
-        "total": 39709,
-        "thirty_day": 4710
+        "total": 39722,
+        "thirty_day": 3920
       }
     ],
-    "total": 39709,
-    "thirty_day": 4710
+    "total": 39722,
+    "thirty_day": 3920
   },
   "dependents": {
     "repositories": 0,
     "packages": 0,
     "url": "https://github.com/netresearch/ldap-manager/network/dependents"
   },
-  "estimated_downstream_reach": 713,
-  "blast_radius": 713,
+  "estimated_downstream_reach": 721,
+  "blast_radius": 721,
   "archived": false
 }

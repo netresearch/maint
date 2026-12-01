@@ -25,7 +25,7 @@
   "homepage": "https://netresearch.github.io/t3x-nr-llm/",
   "default_branch": "main",
   "created_at": "2025-12-22T23:35:44Z",
-  "pushed_at": "2026-11-30T03:41:37Z",
+  "pushed_at": "2026-11-30T17:45:42Z",
   "updated_at": "2026-11-12T16:41:13Z",
   "composer_name": "netresearch/nr-llm",
   "lifetime": {
@@ -33,37 +33,37 @@
     "forks": 2,
     "watchers": 2,
     "network": 2,
-    "open_issues_plus_prs": 23,
-    "commits": 5093,
+    "open_issues_plus_prs": 17,
+    "commits": 5116,
     "issues_open": 4,
     "issues_closed": 168,
-    "prs_open": 19,
-    "prs_merged": 1241,
+    "prs_open": 13,
+    "prs_merged": 1248,
     "prs_closed_unmerged": 47,
     "issues_total": 172,
     "releases": 134,
-    "release_downloads": 2401,
+    "release_downloads": 2402,
     "contributors": 7,
     "external_contributors": 2,
-    "packagist_downloads": 91270,
+    "packagist_downloads": 92146,
     "ghcr_downloads": 0,
     "dependents_repos": 6,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 1216,
+    "commits": 1197,
     "issues_opened": 17,
-    "prs_opened": 259,
-    "prs_merged": 239,
-    "releases": 44,
-    "packagist_downloads": 30282,
+    "prs_opened": 253,
+    "prs_merged": 242,
+    "releases": 43,
+    "packagist_downloads": 28528,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 29069,
-    "clones_unique": 1046,
-    "views_total": 52,
-    "views_unique": 36,
+    "clones_total": 27830,
+    "clones_unique": 1010,
+    "views_total": 56,
+    "views_unique": 38,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -72,13 +72,8 @@
       },
       {
         "referrer": "Google",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "referrer": "extensions.typo3.org",
-        "count": 1,
-        "uniques": 1
+        "count": 2,
+        "uniques": 2
       },
       {
         "referrer": "netresearch.github.io",
@@ -90,8 +85,8 @@
       {
         "path": "/netresearch/t3x-nr-llm",
         "title": "Overview",
-        "count": 20,
-        "uniques": 15
+        "count": 19,
+        "uniques": 14
       },
       {
         "path": "/netresearch/t3x-nr-llm/pull/1475",
@@ -118,6 +113,12 @@
         "uniques": 2
       },
       {
+        "path": "/netresearch/t3x-nr-llm/issues/1484",
+        "title": "/issues/1484",
+        "count": 2,
+        "uniques": 1
+      },
+      {
         "path": "/netresearch/t3x-nr-llm/blob/38408a9c/Documentation/Adr/Adr152EditorActionDeclaration.rst",
         "title": "/blob/38408a9c/Documentation/Adr/Adr152EditorActionDeclaration.rst",
         "count": 1,
@@ -140,12 +141,6 @@
         "title": "/blob/main/.env.example",
         "count": 1,
         "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr-llm/blob/main/CHANGELOG.md",
-        "title": "/blob/main/CHANGELOG.md",
-        "count": 1,
-        "uniques": 1
       }
     ]
   },
@@ -158,7 +153,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 4870,
+      "contributions": 4893,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -194,9 +189,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-llm",
-    "total": 91270,
-    "monthly": 30282,
-    "daily": 971,
+    "total": 92146,
+    "monthly": 28528,
+    "daily": 888,
     "url": "https://packagist.org/packages/netresearch/nr-llm"
   },
   "ghcr": null,
@@ -205,7 +200,7 @@
     "packages": 0,
     "url": "https://github.com/netresearch/t3x-nr-llm/network/dependents"
   },
-  "estimated_downstream_reach": 1435,
-  "blast_radius": 1435,
+  "estimated_downstream_reach": 1442,
+  "blast_radius": 1442,
   "archived": false
 }

@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-10-30T15:16:56Z",
-  "pushed_at": "2026-11-27T05:36:38Z",
+  "pushed_at": "2026-11-30T14:54:51Z",
   "updated_at": "2026-11-12T09:58:43Z",
   "composer_name": "netresearch/nr-temporal-cache",
   "lifetime": {
@@ -21,15 +21,15 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 378,
+    "commits": 380,
     "issues_open": 1,
     "issues_closed": 3,
     "prs_open": 0,
-    "prs_merged": 112,
+    "prs_merged": 113,
     "prs_closed_unmerged": 14,
     "issues_total": 4,
     "releases": 7,
-    "release_downloads": 102,
+    "release_downloads": 103,
     "contributors": 4,
     "external_contributors": 0,
     "packagist_downloads": 9,
@@ -38,30 +38,24 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 29,
+    "commits": 22,
     "issues_opened": 0,
-    "prs_opened": 13,
-    "prs_merged": 12,
-    "releases": 2,
-    "packagist_downloads": 2,
+    "prs_opened": 11,
+    "prs_merged": 10,
+    "releases": 0,
+    "packagist_downloads": 1,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1125,
+    "clones_total": 1123,
     "clones_unique": 117,
-    "views_total": 11,
-    "views_unique": 10,
+    "views_total": 9,
+    "views_unique": 8,
     "top_referrers": [],
     "top_paths": [
       {
         "path": "/netresearch/t3x-nr-temporal-cache/actions/runs/23172997512",
         "title": "/actions/runs/23172997512",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr-temporal-cache/blob/main/COVERAGE_ANALYSIS.md",
-        "title": "/blob/main/COVERAGE_ANALYSIS.md",
         "count": 1,
         "uniques": 1
       },
@@ -74,12 +68,6 @@
       {
         "path": "/netresearch/t3x-nr-temporal-cache/blob/main/README.md",
         "title": "/blob/main/README.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr-temporal-cache/blob/main/TEST_EVIDENCE_REPORT.md",
-        "title": "/blob/main/TEST_EVIDENCE_REPORT.md",
         "count": 1,
         "uniques": 1
       },
@@ -112,6 +100,12 @@
         "title": "/blob/main/ext_conf_template.txt",
         "count": 1,
         "uniques": 1
+      },
+      {
+        "path": "/netresearch/t3x-nr-temporal-cache/commits/main/ext_conf_template.txt",
+        "title": "/commits/main/ext_conf_template.txt",
+        "count": 1,
+        "uniques": 1
       }
     ]
   },
@@ -124,7 +118,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 329,
+      "contributions": 331,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -146,7 +140,7 @@
   "packagist": {
     "name": "netresearch/nr-temporal-cache",
     "total": 9,
-    "monthly": 2,
+    "monthly": 1,
     "daily": 0,
     "url": "https://packagist.org/packages/netresearch/nr-temporal-cache"
   },
@@ -156,7 +150,7 @@
     "packages": 0,
     "url": "https://github.com/netresearch/t3x-nr-temporal-cache/network/dependents"
   },
-  "estimated_downstream_reach": 116,
-  "blast_radius": 116,
+  "estimated_downstream_reach": 117,
+  "blast_radius": 117,
   "archived": false
 }
