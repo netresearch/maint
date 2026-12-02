@@ -18,7 +18,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2017-05-12T13:29:43Z",
-  "pushed_at": "2026-11-30T22:49:53Z",
+  "pushed_at": "2026-12-01T23:35:53Z",
   "updated_at": "2026-11-24T12:10:38Z",
   "composer_name": "netresearch/rte-ckeditor-image",
   "lifetime": {
@@ -26,47 +26,47 @@
     "forks": 69,
     "watchers": 6,
     "network": 69,
-    "open_issues_plus_prs": 9,
-    "commits": 2155,
+    "open_issues_plus_prs": 8,
+    "commits": 2159,
     "issues_open": 4,
     "issues_closed": 292,
-    "prs_open": 5,
-    "prs_merged": 609,
+    "prs_open": 4,
+    "prs_merged": 611,
     "prs_closed_unmerged": 69,
     "issues_total": 296,
     "releases": 71,
     "release_downloads": 440,
     "contributors": 51,
     "external_contributors": 44,
-    "packagist_downloads": 1197070,
+    "packagist_downloads": 1198550,
     "ghcr_downloads": 0,
     "dependents_repos": 47,
     "dependents_packages": 3
   },
   "recent_30d": {
-    "commits": 143,
+    "commits": 147,
     "issues_opened": 4,
     "prs_opened": 41,
-    "prs_merged": 35,
+    "prs_merged": 36,
     "releases": 2,
-    "packagist_downloads": 38085,
+    "packagist_downloads": 37923,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 7281,
-    "clones_unique": 503,
-    "views_total": 126,
-    "views_unique": 90,
+    "clones_total": 7774,
+    "clones_unique": 521,
+    "views_total": 110,
+    "views_unique": 93,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 6,
-        "uniques": 6
+        "count": 4,
+        "uniques": 4
       },
       {
         "referrer": "extensions.typo3.org",
-        "count": 4,
-        "uniques": 4
+        "count": 3,
+        "uniques": 3
       },
       {
         "referrer": "github.com",
@@ -81,28 +81,16 @@
     ],
     "top_paths": [
       {
-        "path": "/netresearch/t3x-rte_ckeditor_image/issues",
-        "title": "/issues",
-        "count": 16,
-        "uniques": 3
-      },
-      {
         "path": "/netresearch/t3x-rte_ckeditor_image",
         "title": "Overview",
         "count": 11,
         "uniques": 11
       },
       {
-        "path": "/netresearch/t3x-rte_ckeditor_image/issues/837",
-        "title": "/issues/837",
+        "path": "/netresearch/t3x-rte_ckeditor_image/issues",
+        "title": "/issues",
         "count": 6,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-rte_ckeditor_image/blob/main/SECURITY.md",
-        "title": "/blob/main/SECURITY.md",
-        "count": 4,
-        "uniques": 4
+        "uniques": 3
       },
       {
         "path": "/netresearch/t3x-rte_ckeditor_image/blob/main/CONTRIBUTING.md",
@@ -113,6 +101,12 @@
       {
         "path": "/netresearch/t3x-rte_ckeditor_image/blob/main/Documentation/Index.md",
         "title": "/blob/main/Documentation/Index.md",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/netresearch/t3x-rte_ckeditor_image/blob/main/SECURITY.md",
+        "title": "/blob/main/SECURITY.md",
         "count": 3,
         "uniques": 3
       },
@@ -129,16 +123,22 @@
         "uniques": 3
       },
       {
-        "path": "/netresearch/t3x-rte_ckeditor_image/issues/304",
-        "title": "/issues/304",
-        "count": 3,
-        "uniques": 3
-      },
-      {
         "path": "/netresearch/t3x-rte_ckeditor_image/releases",
         "title": "/releases",
         "count": 3,
         "uniques": 3
+      },
+      {
+        "path": "/netresearch/t3x-rte_ckeditor_image/blob/main/CHANGELOG.md",
+        "title": "/blob/main/CHANGELOG.md",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/netresearch/t3x-rte_ckeditor_image/blob/main/claudedocs/API_REFERENCE.md",
+        "title": "/blob/main/claudedocs/API_REFERENCE.md",
+        "count": 2,
+        "uniques": 2
       }
     ]
   },
@@ -151,12 +151,12 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 1556,
+      "contributions": 1558,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 199,
+      "contributions": 201,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -202,9 +202,9 @@
   ],
   "packagist": {
     "name": "netresearch/rte-ckeditor-image",
-    "total": 1197070,
-    "monthly": 38085,
-    "daily": 1718,
+    "total": 1198550,
+    "monthly": 37923,
+    "daily": 1585,
     "url": "https://packagist.org/packages/netresearch/rte-ckeditor-image"
   },
   "ghcr": null,
@@ -213,7 +213,7 @@
     "packages": 3,
     "url": "https://github.com/netresearch/t3x-rte_ckeditor_image/network/dependents"
   },
-  "estimated_downstream_reach": 1269,
-  "blast_radius": 1269,
+  "estimated_downstream_reach": 1271,
+  "blast_radius": 1271,
   "archived": false
 }

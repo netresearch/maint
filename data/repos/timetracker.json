@@ -28,50 +28,50 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2016-05-12T13:47:03Z",
-  "pushed_at": "2026-11-30T21:34:42Z",
-  "updated_at": "2026-11-30T18:48:21Z",
+  "pushed_at": "2026-12-01T16:34:50Z",
+  "updated_at": "2026-12-01T08:55:58Z",
   "composer_name": "netresearch/timetracker",
   "lifetime": {
     "stars": 30,
     "forks": 27,
-    "watchers": 6,
+    "watchers": 4,
     "network": 27,
     "open_issues_plus_prs": 18,
-    "commits": 3446,
-    "issues_open": 16,
-    "issues_closed": 93,
-    "prs_open": 2,
-    "prs_merged": 771,
+    "commits": 3467,
+    "issues_open": 15,
+    "issues_closed": 98,
+    "prs_open": 3,
+    "prs_merged": 777,
     "prs_closed_unmerged": 161,
-    "issues_total": 109,
+    "issues_total": 113,
     "releases": 41,
     "release_downloads": 251,
     "contributors": 11,
     "external_contributors": 5,
     "packagist_downloads": 0,
-    "ghcr_downloads": 65015,
+    "ghcr_downloads": 65231,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 312,
-    "issues_opened": 32,
-    "prs_opened": 140,
-    "prs_merged": 102,
+    "commits": 327,
+    "issues_opened": 36,
+    "prs_opened": 138,
+    "prs_merged": 104,
     "releases": 4,
     "packagist_downloads": 0,
-    "ghcr_downloads": 11076
+    "ghcr_downloads": 10969
   },
   "traffic_14d": {
-    "clones_total": 9017,
-    "clones_unique": 1251,
-    "views_total": 95,
-    "views_unique": 54,
+    "clones_total": 9669,
+    "clones_unique": 1229,
+    "views_total": 99,
+    "views_unique": 62,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 10,
-        "uniques": 10
+        "count": 8,
+        "uniques": 8
       },
       {
         "referrer": "Google",
@@ -83,18 +83,12 @@
       {
         "path": "/netresearch/timetracker",
         "title": "Overview",
-        "count": 19,
-        "uniques": 13
+        "count": 15,
+        "uniques": 11
       },
       {
         "path": "/netresearch/timetracker/blob/main/docs/API_DOCUMENTATION.md",
         "title": "/blob/main/docs/API_DOCUMENTATION.md",
-        "count": 4,
-        "uniques": 4
-      },
-      {
-        "path": "/netresearch/timetracker/tree/main/src",
-        "title": "/tree/main/src",
         "count": 4,
         "uniques": 4
       },
@@ -117,10 +111,10 @@
         "uniques": 3
       },
       {
-        "path": "/netresearch/timetracker/blob/main/TASKS.md",
-        "title": "/blob/main/TASKS.md",
-        "count": 2,
-        "uniques": 2
+        "path": "/netresearch/timetracker/tree/main/src",
+        "title": "/tree/main/src",
+        "count": 3,
+        "uniques": 3
       },
       {
         "path": "/netresearch/timetracker/blob/main/docs/performance.md",
@@ -139,6 +133,12 @@
         "title": "/commit/efe8a90e231795d7199517333ea0612db6691661",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "path": "/netresearch/timetracker/tree/main/src/Service",
+        "title": "/tree/main/src/Service",
+        "count": 2,
+        "uniques": 2
       }
     ]
   },
@@ -151,7 +151,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 2855,
+      "contributions": 2876,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -206,19 +206,19 @@
       {
         "package": "timetracker",
         "url": "https://github.com/netresearch/timetracker/pkgs/container/timetracker",
-        "total": 65015,
-        "thirty_day": 11076
+        "total": 65231,
+        "thirty_day": 10969
       }
     ],
-    "total": 65015,
-    "thirty_day": 11076
+    "total": 65231,
+    "thirty_day": 10969
   },
   "dependents": {
     "repositories": 0,
     "packages": 0,
     "url": "https://github.com/netresearch/timetracker/network/dependents"
   },
-  "estimated_downstream_reach": 949,
-  "blast_radius": 949,
+  "estimated_downstream_reach": 959,
+  "blast_radius": 959,
   "archived": false
 }

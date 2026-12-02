@@ -10,7 +10,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-08-18T16:10:14Z",
-  "pushed_at": "2026-11-30T14:28:33Z",
+  "pushed_at": "2026-12-01T18:51:46Z",
   "updated_at": "2026-11-12T11:50:34Z",
   "composer_name": "netresearch/nr-llm-compat",
   "lifetime": {
@@ -19,11 +19,11 @@
     "watchers": 0,
     "network": 0,
     "open_issues_plus_prs": 1,
-    "commits": 264,
+    "commits": 266,
     "issues_open": 1,
     "issues_closed": 3,
     "prs_open": 0,
-    "prs_merged": 96,
+    "prs_merged": 97,
     "prs_closed_unmerged": 7,
     "issues_total": 4,
     "releases": 28,
@@ -36,19 +36,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 104,
+    "commits": 102,
     "issues_opened": 1,
-    "prs_opened": 41,
-    "prs_merged": 40,
-    "releases": 15,
-    "packagist_downloads": 1261,
+    "prs_opened": 40,
+    "prs_merged": 39,
+    "releases": 13,
+    "packagist_downloads": 1161,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 4589,
-    "clones_unique": 259,
-    "views_total": 3,
-    "views_unique": 3,
+    "clones_total": 4475,
+    "clones_unique": 261,
+    "views_total": 4,
+    "views_unique": 4,
     "top_referrers": [],
     "top_paths": [
       {
@@ -60,6 +60,12 @@
       {
         "path": "/netresearch/t3x-nr-llm-compat/blob/main/docs/SECURITY-ASSURANCE.md",
         "title": "/blob/main/docs/SECURITY-ASSURANCE.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/netresearch/t3x-nr-llm-compat/pull/107",
+        "title": "/pull/107",
         "count": 1,
         "uniques": 1
       },
@@ -80,7 +86,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 254,
+      "contributions": 256,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -92,8 +98,8 @@
   "packagist": {
     "name": "netresearch/nr-llm-compat",
     "total": 3018,
-    "monthly": 1261,
-    "daily": 3,
+    "monthly": 1161,
+    "daily": 0,
     "url": "https://packagist.org/packages/netresearch/nr-llm-compat"
   },
   "ghcr": null,
@@ -102,7 +108,7 @@
     "packages": 0,
     "url": "https://github.com/netresearch/t3x-nr-llm-compat/network/dependents"
   },
-  "estimated_downstream_reach": 100,
-  "blast_radius": 100,
+  "estimated_downstream_reach": 101,
+  "blast_radius": 101,
   "archived": false
 }

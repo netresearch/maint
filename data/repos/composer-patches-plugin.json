@@ -34,9 +34,9 @@
     "release_downloads": 0,
     "contributors": 16,
     "external_contributors": 12,
-    "packagist_downloads": 285260,
+    "packagist_downloads": 285429,
     "ghcr_downloads": 0,
-    "dependents_repos": 48,
+    "dependents_repos": 49,
     "dependents_packages": 8
   },
   "recent_30d": {
@@ -45,14 +45,14 @@
     "prs_opened": 1,
     "prs_merged": 1,
     "releases": 0,
-    "packagist_downloads": 3100,
+    "packagist_downloads": 3126,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
     "clones_total": 115,
     "clones_unique": 56,
-    "views_total": 32,
-    "views_unique": 20,
+    "views_total": 30,
+    "views_unique": 19,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -69,20 +69,14 @@
       {
         "path": "/netresearch/composer-patches-plugin",
         "title": "Overview",
-        "count": 13,
-        "uniques": 7
+        "count": 10,
+        "uniques": 5
       },
       {
         "path": "/netresearch/composer-patches-plugin/blob/master/README.md",
         "title": "/blob/master/README.md",
         "count": 3,
         "uniques": 3
-      },
-      {
-        "path": "/netresearch/composer-patches-plugin/issues",
-        "title": "/issues",
-        "count": 2,
-        "uniques": 2
       },
       {
         "path": "/netresearch/composer-patches-plugin/blob/887c818b3087941372ed714696b96555c4a985a3/copilot-setup-steps.yaml",
@@ -123,6 +117,12 @@
       {
         "path": "/netresearch/composer-patches-plugin/commit/d2d5ba401670d7bf0c8f94f5601093436182dc42",
         "title": "/commit/d2d5ba401670d7bf0c8f94f5601093436182dc42",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/netresearch/composer-patches-plugin/commit/edfb1b40b950e2533ece4d9db65de2b0f70ba5b1",
+        "title": "/commit/edfb1b40b950e2533ece4d9db65de2b0f70ba5b1",
         "count": 1,
         "uniques": 1
       }
@@ -188,18 +188,18 @@
   ],
   "packagist": {
     "name": "netresearch/composer-patches-plugin",
-    "total": 285260,
-    "monthly": 3100,
-    "daily": 141,
+    "total": 285429,
+    "monthly": 3126,
+    "daily": 153,
     "url": "https://packagist.org/packages/netresearch/composer-patches-plugin"
   },
   "ghcr": null,
   "dependents": {
-    "repositories": 48,
+    "repositories": 49,
     "packages": 8,
     "url": "https://github.com/netresearch/composer-patches-plugin/network/dependents"
   },
-  "estimated_downstream_reach": 255,
-  "blast_radius": 255,
+  "estimated_downstream_reach": 257,
+  "blast_radius": 257,
   "archived": false
 }

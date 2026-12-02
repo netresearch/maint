@@ -24,7 +24,7 @@
   "homepage": "https://netresearch.github.io/claude-code-marketplace/",
   "default_branch": "main",
   "created_at": "2025-10-18T07:59:00Z",
-  "pushed_at": "2026-11-26T18:29:28Z",
+  "pushed_at": "2026-12-02T00:41:40Z",
   "updated_at": "2026-12-01T02:29:38Z",
   "composer_name": null,
   "lifetime": {
@@ -33,11 +33,11 @@
     "watchers": 2,
     "network": 25,
     "open_issues_plus_prs": 1,
-    "commits": 434,
+    "commits": 436,
     "issues_open": 1,
     "issues_closed": 12,
     "prs_open": 0,
-    "prs_merged": 107,
+    "prs_merged": 108,
     "prs_closed_unmerged": 26,
     "issues_total": 13,
     "releases": 3,
@@ -50,29 +50,29 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 14,
+    "commits": 16,
     "issues_opened": 0,
-    "prs_opened": 7,
-    "prs_merged": 6,
+    "prs_opened": 8,
+    "prs_merged": 7,
     "releases": 0,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1936,
-    "clones_unique": 649,
-    "views_total": 240,
-    "views_unique": 145,
+    "clones_total": 1719,
+    "clones_unique": 627,
+    "views_total": 214,
+    "views_unique": 137,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 58,
+        "count": 56,
         "uniques": 41
       },
       {
         "referrer": "Google",
-        "count": 49,
-        "uniques": 47
+        "count": 44,
+        "uniques": 43
       },
       {
         "referrer": "t.co",
@@ -83,11 +83,6 @@
         "referrer": "yandex.ru",
         "count": 2,
         "uniques": 2
-      },
-      {
-        "referrer": "DuckDuckGo",
-        "count": 1,
-        "uniques": 1
       },
       {
         "referrer": "buildwithclaude.com",
@@ -104,31 +99,25 @@
       {
         "path": "/netresearch/claude-code-marketplace",
         "title": "Overview",
-        "count": 160,
-        "uniques": 129
-      },
-      {
-        "path": "/netresearch/claude-code-marketplace/tree/main/.claude-plugin",
-        "title": "/tree/main/.claude-plugin",
-        "count": 7,
-        "uniques": 6
-      },
-      {
-        "path": "/netresearch/claude-code-marketplace/discussions",
-        "title": "/discussions",
-        "count": 7,
-        "uniques": 4
+        "count": 147,
+        "uniques": 122
       },
       {
         "path": "/netresearch/claude-code-marketplace/pulls",
         "title": "/pulls",
-        "count": 6,
+        "count": 7,
         "uniques": 4
       },
       {
-        "path": "/netresearch/claude-code-marketplace/tree/main/.githooks",
-        "title": "/tree/main/.githooks",
-        "count": 4,
+        "path": "/netresearch/claude-code-marketplace/tree/main/.claude-plugin",
+        "title": "/tree/main/.claude-plugin",
+        "count": 6,
+        "uniques": 5
+      },
+      {
+        "path": "/netresearch/claude-code-marketplace/discussions",
+        "title": "/discussions",
+        "count": 6,
         "uniques": 4
       },
       {
@@ -138,20 +127,8 @@
         "uniques": 3
       },
       {
-        "path": "/netresearch/claude-code-marketplace/blob/main/AGENTS.md",
-        "title": "/blob/main/AGENTS.md",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "path": "/netresearch/claude-code-marketplace/blob/main/renovate.json",
-        "title": "/blob/main/renovate.json",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "path": "/netresearch/claude-code-marketplace/tree/main/docs",
-        "title": "/tree/main/docs",
+        "path": "/netresearch/claude-code-marketplace/tree/main/.githooks",
+        "title": "/tree/main/.githooks",
         "count": 3,
         "uniques": 3
       },
@@ -160,6 +137,24 @@
         "title": "/tree/main/scripts",
         "count": 3,
         "uniques": 3
+      },
+      {
+        "path": "/netresearch/claude-code-marketplace/tree/main/skills/php-modernization",
+        "title": "/tree/main/skills/php-modernization",
+        "count": 3,
+        "uniques": 2
+      },
+      {
+        "path": "/netresearch/claude-code-marketplace/blob/main/AGENTS.md",
+        "title": "/blob/main/AGENTS.md",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/netresearch/claude-code-marketplace/blob/main/LICENSE",
+        "title": "/blob/main/LICENSE",
+        "count": 2,
+        "uniques": 2
       }
     ]
   },
@@ -182,7 +177,7 @@
     },
     {
       "login": "renovate[bot]",
-      "contributions": 37,
+      "contributions": 39,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -223,7 +218,7 @@
     "packages": 0,
     "url": "https://github.com/netresearch/claude-code-marketplace/network/dependents"
   },
-  "estimated_downstream_reach": 182,
-  "blast_radius": 182,
+  "estimated_downstream_reach": 183,
+  "blast_radius": 183,
   "archived": false
 }

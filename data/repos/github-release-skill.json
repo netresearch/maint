@@ -10,7 +10,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-04-10T11:16:02Z",
-  "pushed_at": "2026-12-01T01:23:32Z",
+  "pushed_at": "2026-12-02T00:07:14Z",
   "updated_at": "2026-11-23T15:27:35Z",
   "composer_name": null,
   "lifetime": {
@@ -18,12 +18,12 @@
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 2,
-    "commits": 648,
+    "open_issues_plus_prs": 3,
+    "commits": 653,
     "issues_open": 2,
     "issues_closed": 14,
-    "prs_open": 0,
-    "prs_merged": 242,
+    "prs_open": 1,
+    "prs_merged": 243,
     "prs_closed_unmerged": 2,
     "issues_total": 16,
     "releases": 43,
@@ -36,19 +36,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 142,
+    "commits": 147,
     "issues_opened": 3,
-    "prs_opened": 46,
-    "prs_merged": 48,
+    "prs_opened": 48,
+    "prs_merged": 49,
     "releases": 6,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5134,
-    "clones_unique": 403,
-    "views_total": 51,
-    "views_unique": 40,
+    "clones_total": 4949,
+    "clones_unique": 430,
+    "views_total": 49,
+    "views_unique": 37,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -57,26 +57,26 @@
       },
       {
         "referrer": "Google",
-        "count": 3,
-        "uniques": 3
+        "count": 5,
+        "uniques": 4
       }
     ],
     "top_paths": [
       {
         "path": "/netresearch/github-release-skill",
         "title": "Overview",
-        "count": 16,
-        "uniques": 7
-      },
-      {
-        "path": "/netresearch/github-release-skill/compare/v1.7.0...HEAD",
-        "title": "/compare/v1.7.0...HEAD",
-        "count": 4,
-        "uniques": 4
+        "count": 17,
+        "uniques": 8
       },
       {
         "path": "/netresearch/github-release-skill/releases",
         "title": "/releases",
+        "count": 5,
+        "uniques": 5
+      },
+      {
+        "path": "/netresearch/github-release-skill/compare/v1.7.0...HEAD",
+        "title": "/compare/v1.7.0...HEAD",
         "count": 4,
         "uniques": 4
       },
@@ -89,18 +89,6 @@
       {
         "path": "/netresearch/github-release-skill/blob/main/README.md",
         "title": "/blob/main/README.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/github-release-skill/compare/v1.6.0...v1.6.1",
-        "title": "/compare/v1.6.0...v1.6.1",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/github-release-skill/compare/v1.6.1...HEAD",
-        "title": "/compare/v1.6.1...HEAD",
         "count": 2,
         "uniques": 2
       },
@@ -121,6 +109,18 @@
         "title": "/blob/22782a72010596c603431ca1cbcd748da279daa5/skills/github-release/references/ecosystem-detection.md",
         "count": 1,
         "uniques": 1
+      },
+      {
+        "path": "/netresearch/github-release-skill/blob/22782a72010596c603431ca1cbcd748da279daa5/skills/github-release/references/immutable-releases.md",
+        "title": "/blob/22782a72010596c603431ca1cbcd748da279daa5/skills/github-release/references/immutable-releases.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/netresearch/github-release-skill/blob/22782a72010596c603431ca1cbcd748da279daa5/skills/github-release/references/npm-staged-publishing.md",
+        "title": "/blob/22782a72010596c603431ca1cbcd748da279daa5/skills/github-release/references/npm-staged-publishing.md",
+        "count": 1,
+        "uniques": 1
       }
     ]
   },
@@ -133,7 +133,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 572,
+      "contributions": 577,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -154,7 +154,7 @@
     "packages": 0,
     "url": "https://github.com/netresearch/github-release-skill/network/dependents"
   },
-  "estimated_downstream_reach": 258,
-  "blast_radius": 258,
+  "estimated_downstream_reach": 259,
+  "blast_radius": 259,
   "archived": false
 }

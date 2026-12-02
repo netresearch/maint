@@ -19,7 +19,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-01-30T19:41:25Z",
-  "pushed_at": "2026-11-30T23:32:05Z",
+  "pushed_at": "2026-12-01T15:09:23Z",
   "updated_at": "2026-11-23T15:30:39Z",
   "composer_name": null,
   "lifetime": {
@@ -28,11 +28,11 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 2,
-    "commits": 444,
+    "commits": 447,
     "issues_open": 1,
     "issues_closed": 10,
     "prs_open": 1,
-    "prs_merged": 145,
+    "prs_merged": 146,
     "prs_closed_unmerged": 1,
     "issues_total": 11,
     "releases": 40,
@@ -45,32 +45,44 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 36,
+    "commits": 39,
     "issues_opened": 0,
-    "prs_opened": 16,
-    "prs_merged": 17,
+    "prs_opened": 17,
+    "prs_merged": 18,
     "releases": 2,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1986,
-    "clones_unique": 243,
-    "views_total": 23,
-    "views_unique": 19,
+    "clones_total": 1963,
+    "clones_unique": 261,
+    "views_total": 31,
+    "views_unique": 25,
     "top_referrers": [
       {
         "referrer": "github.com",
-        "count": 7,
-        "uniques": 4
+        "count": 9,
+        "uniques": 5
       }
     ],
     "top_paths": [
       {
         "path": "/netresearch/automated-assessment-skill",
         "title": "Overview",
-        "count": 11,
-        "uniques": 8
+        "count": 16,
+        "uniques": 12
+      },
+      {
+        "path": "/netresearch/automated-assessment-skill/blob/main/skills/automated-assessment/refe",
+        "title": "/blob/main/skills/automated-assessment/refe",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/netresearch/automated-assessment-skill/pulls",
+        "title": "/pulls",
+        "count": 2,
+        "uniques": 2
       },
       {
         "path": "/netresearch/automated-assessment-skill/blob/2b19d7e477061ed1deb64b15211f9b7a5127e0a5/README.md",
@@ -113,18 +125,6 @@
         "title": "/blob/2b19d7e477061ed1deb64b15211f9b7a5127e0a5/skills/automated-assessment/references/verification-patterns.md",
         "count": 1,
         "uniques": 1
-      },
-      {
-        "path": "/netresearch/automated-assessment-skill/blob/7589e6838374d7c4f6d8e88dec3123bef0ddcca0/README.md",
-        "title": "/blob/7589e6838374d7c4f6d8e88dec3123bef0ddcca0/README.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/automated-assessment-skill/blob/7589e6838374d7c4f6d8e88dec3123bef0ddcca0/skills/automated-assessment/references/checkpoint-workflow.md",
-        "title": "/blob/7589e6838374d7c4f6d8e88dec3123bef0ddcca0/skills/automated-assessment/references/checkpoint-workflow.md",
-        "count": 1,
-        "uniques": 1
       }
     ]
   },
@@ -137,7 +137,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 356,
+      "contributions": 359,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -168,7 +168,7 @@
     "packages": 0,
     "url": "https://github.com/netresearch/automated-assessment-skill/network/dependents"
   },
-  "estimated_downstream_reach": 156,
-  "blast_radius": 156,
+  "estimated_downstream_reach": 157,
+  "blast_radius": 157,
   "archived": false
 }

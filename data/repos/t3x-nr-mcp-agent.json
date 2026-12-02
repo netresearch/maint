@@ -21,7 +21,7 @@
   "homepage": "https://netresearch.github.io/t3x-nr-mcp-agent/",
   "default_branch": "main",
   "created_at": "2026-03-22T17:16:16Z",
-  "pushed_at": "2026-11-30T17:55:45Z",
+  "pushed_at": "2026-12-01T20:02:09Z",
   "updated_at": "2026-11-12T11:31:16Z",
   "composer_name": "netresearch/nr-mcp-agent",
   "lifetime": {
@@ -30,11 +30,11 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 2,
-    "commits": 1306,
+    "commits": 1308,
     "issues_open": 1,
     "issues_closed": 14,
     "prs_open": 1,
-    "prs_merged": 360,
+    "prs_merged": 361,
     "prs_closed_unmerged": 8,
     "issues_total": 15,
     "releases": 100,
@@ -47,25 +47,20 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 262,
+    "commits": 239,
     "issues_opened": 1,
-    "prs_opened": 87,
-    "prs_merged": 90,
-    "releases": 31,
-    "packagist_downloads": 1599,
+    "prs_opened": 81,
+    "prs_merged": 82,
+    "releases": 28,
+    "packagist_downloads": 1496,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5271,
-    "clones_unique": 336,
-    "views_total": 35,
-    "views_unique": 15,
+    "clones_total": 4552,
+    "clones_unique": 315,
+    "views_total": 33,
+    "views_unique": 14,
     "top_referrers": [
-      {
-        "referrer": "Google",
-        "count": 5,
-        "uniques": 4
-      },
       {
         "referrer": "netresearch.github.io",
         "count": 5,
@@ -74,6 +69,11 @@
       {
         "referrer": "extensions.typo3.org",
         "count": 4,
+        "uniques": 3
+      },
+      {
+        "referrer": "Google",
+        "count": 3,
         "uniques": 3
       },
       {
@@ -86,14 +86,8 @@
       {
         "path": "/netresearch/t3x-nr-mcp-agent",
         "title": "Overview",
-        "count": 19,
-        "uniques": 12
-      },
-      {
-        "path": "/netresearch/t3x-nr-mcp-agent/releases",
-        "title": "/releases",
-        "count": 2,
-        "uniques": 1
+        "count": 18,
+        "uniques": 11
       },
       {
         "path": "/netresearch/t3x-nr-mcp-agent/blob/91063eafd7b2386503d47efb9ff5695ed2bf7b56/composer.json",
@@ -138,6 +132,12 @@
         "uniques": 1
       },
       {
+        "path": "/netresearch/t3x-nr-mcp-agent/releases",
+        "title": "/releases",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/netresearch/t3x-nr-mcp-agent/tree/main",
         "title": "/tree/main",
         "count": 1,
@@ -154,7 +154,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 1041,
+      "contributions": 1043,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -186,8 +186,8 @@
   "packagist": {
     "name": "netresearch/nr-mcp-agent",
     "total": 4449,
-    "monthly": 1599,
-    "daily": 10,
+    "monthly": 1496,
+    "daily": 0,
     "url": "https://packagist.org/packages/netresearch/nr-mcp-agent"
   },
   "ghcr": null,
@@ -196,7 +196,7 @@
     "packages": 0,
     "url": "https://github.com/netresearch/t3x-nr-mcp-agent/network/dependents"
   },
-  "estimated_downstream_reach": 378,
-  "blast_radius": 378,
+  "estimated_downstream_reach": 379,
+  "blast_radius": 379,
   "archived": false
 }

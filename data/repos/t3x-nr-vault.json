@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-12-28T09:41:02Z",
-  "pushed_at": "2026-11-30T17:01:34Z",
+  "pushed_at": "2026-12-02T01:41:59Z",
   "updated_at": "2026-11-12T20:39:54Z",
   "composer_name": "netresearch/nr-vault",
   "lifetime": {
@@ -20,55 +20,61 @@
     "forks": 0,
     "watchers": 2,
     "network": 0,
-    "open_issues_plus_prs": 17,
-    "commits": 2331,
-    "issues_open": 15,
+    "open_issues_plus_prs": 19,
+    "commits": 2367,
+    "issues_open": 17,
     "issues_closed": 57,
     "prs_open": 2,
-    "prs_merged": 517,
+    "prs_merged": 531,
     "prs_closed_unmerged": 26,
-    "issues_total": 72,
-    "releases": 52,
-    "release_downloads": 800,
+    "issues_total": 74,
+    "releases": 53,
+    "release_downloads": 810,
     "contributors": 5,
     "external_contributors": 0,
-    "packagist_downloads": 223011,
+    "packagist_downloads": 224421,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 398,
-    "issues_opened": 40,
-    "prs_opened": 87,
-    "prs_merged": 84,
-    "releases": 15,
-    "packagist_downloads": 54664,
+    "commits": 434,
+    "issues_opened": 42,
+    "prs_opened": 100,
+    "prs_merged": 97,
+    "releases": 16,
+    "packagist_downloads": 53298,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 11509,
-    "clones_unique": 642,
-    "views_total": 19,
-    "views_unique": 16,
+    "clones_total": 11993,
+    "clones_unique": 674,
+    "views_total": 24,
+    "views_unique": 19,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 4,
-        "uniques": 3
+        "count": 5,
+        "uniques": 4
       },
       {
         "referrer": "github.com",
-        "count": 1,
-        "uniques": 1
+        "count": 2,
+        "uniques": 2
       }
     ],
     "top_paths": [
       {
         "path": "/netresearch/t3x-nr-vault",
         "title": "Overview",
-        "count": 6,
-        "uniques": 5
+        "count": 7,
+        "uniques": 6
+      },
+      {
+        "path": "/netresearch/t3x-nr-vault/tree/main",
+        "title": "/tree/main",
+        "count": 3,
+        "uniques": 2
       },
       {
         "path": "/netresearch/t3x-nr-vault/blob/main/docs/database.md",
@@ -83,14 +89,14 @@
         "uniques": 2
       },
       {
-        "path": "/netresearch/t3x-nr-vault/tree/main",
-        "title": "/tree/main",
-        "count": 2,
+        "path": "/netresearch/t3x-nr-vault/blob/9b020f46/Classes/Event/SecretUpdatedEvent.php",
+        "title": "/blob/9b020f46/Classes/Event/SecretUpdatedEvent.php",
+        "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/t3x-nr-vault/blob/9b020f46/Classes/Event/SecretUpdatedEvent.php",
-        "title": "/blob/9b020f46/Classes/Event/SecretUpdatedEvent.php",
+        "path": "/netresearch/t3x-nr-vault/blob/main/CHANGELOG.md",
+        "title": "/blob/main/CHANGELOG.md",
         "count": 1,
         "uniques": 1
       },
@@ -117,30 +123,24 @@
         "title": "/issues/494",
         "count": 1,
         "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr-vault/issues/496",
-        "title": "/issues/496",
-        "count": 1,
-        "uniques": 1
       }
     ]
   },
   "latest_release": {
-    "name": "v1.12.0",
-    "tag_name": "v1.12.0",
-    "published_at": "2026-11-29T02:04:50Z",
-    "url": "https://github.com/netresearch/t3x-nr-vault/releases/tag/v1.12.0"
+    "name": "v1.13.0",
+    "tag_name": "v1.13.0",
+    "published_at": "2026-12-01T07:45:11Z",
+    "url": "https://github.com/netresearch/t3x-nr-vault/releases/tag/v1.13.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 2084,
+      "contributions": 2118,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 185,
+      "contributions": 187,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -161,9 +161,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-vault",
-    "total": 223011,
-    "monthly": 54664,
-    "daily": 1905,
+    "total": 224421,
+    "monthly": 53298,
+    "daily": 1297,
     "url": "https://packagist.org/packages/netresearch/nr-vault"
   },
   "ghcr": null,
@@ -172,7 +172,7 @@
     "packages": 0,
     "url": "https://github.com/netresearch/t3x-nr-vault/network/dependents"
   },
-  "estimated_downstream_reach": 589,
-  "blast_radius": 589,
+  "estimated_downstream_reach": 605,
+  "blast_radius": 605,
   "archived": false
 }
