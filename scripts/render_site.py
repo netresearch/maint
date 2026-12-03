@@ -795,7 +795,7 @@ def main() -> None:
         shutil.rmtree(assets_dst)
     shutil.copytree(assets_src, assets_dst)
     (assets_dst / "site-shell").mkdir()
-    for name in ("site-shell.css", "site-shell.js", "netresearch-symbol-only.svg"):
+    for name in ("site-shell.css", "site-shell.js", "lufox-symbol-only.svg"):
         shutil.copyfile(SHELL_SOURCE / name, assets_dst / "site-shell" / name)
 
     citation_cff = ROOT / "CITATION.cff"

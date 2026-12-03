@@ -108,7 +108,7 @@ def main() -> int:
         for problem in check_contact_links(html, lang):
             errors.append(f"{name}: {problem}")
 
-        logos = re.findall(r'<img[^>]+assets/site-shell/netresearch-symbol-only\.svg[^>]*>', html)
+        logos = re.findall(r'<img[^>]+assets/site-shell/lufox-symbol-only\.svg[^>]*>', html)
         if len(logos) != 1:
             errors.append(f"{name}: the logo appears {len(logos)} times, expected exactly once")
 
@@ -138,7 +138,7 @@ def main() -> int:
                      "assets/vendor/chart.umd.min.js"):
         if not (OUTPUT_DIR / required).exists():
             errors.append(f"missing {required}")
-    for name in ("site-shell.css", "site-shell.js", "netresearch-symbol-only.svg"):
+    for name in ("site-shell.css", "site-shell.js", "lufox-symbol-only.svg"):
         shipped = OUTPUT_DIR / "assets/site-shell" / name
         source = Path(__file__).resolve().parents[1] / "shared/site-shell" / name
         if not shipped.is_file() or shipped.read_bytes() != source.read_bytes():
