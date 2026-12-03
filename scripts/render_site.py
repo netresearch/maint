@@ -51,6 +51,7 @@ DASHBOARD = ROOT / "dashboard"
 OUTPUT_DIR = Path(os.environ.get("OUTPUT_DIR", "build"))
 SITE_URL = os.environ.get("SITE_URL", "https://netresearch.github.io/maint/")
 COMPANY_URL = "https://www.lufox.de/"
+COMPANY_NAME = "Lufox Digital GmbH"
 
 LANGS = ("en", "de")
 
@@ -271,7 +272,7 @@ def json_ld_for(t: dict, snapshot: dict, canonical: str) -> str:
     organisation = {
         SCHEMA_TYPE: "Organization",
         "@id": f"{SITE_URL}#organization",
-        "name": "Lufox Digital GmbH",
+        "name": COMPANY_NAME,
         "url": COMPANY_URL,
     }
     dataset = {
@@ -464,7 +465,7 @@ def write_csv(rows: list[dict], path: Path) -> None:
 
 DICTIONARY = {
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Lufox Digital GmbH",
+    "attribution": COMPANY_NAME,
     "fields": {
         "stars": {"kind": "point-in-time", "meaning": "GitHub stargazers at collection time."},
         "forks": {"kind": "point-in-time", "meaning": "GitHub forks at collection time."},
@@ -522,15 +523,30 @@ def migrate_snapshot_shell(markup: str, header: str, base: str, bootstrap: str, 
     return markup
 
 
-# Footer destinations of archived pages, by purpose. Archives written before the
-# Lufox rename link the company, contact and legal pages on www.netresearch.de;
+# Footer destinations of archived pages. Archives written before the Lufox
+# rename link the company, contact and legal pages on www.netresearch.de;
 # early English archives also use the German paths.
 LEGACY_COMPANY_HOSTS = ("https://www.netresearch.de/", COMPANY_URL)
-FOOTER_PATHS = {
-    "contact": ({"de": "kontakt/", "en": "en/contact/"}, ("kontakt/", "en/contact/")),
-    "imprint": ({"de": "impressum/", "en": "en/imprint/"}, ("impressum/", "en/imprint/")),
-    "privacy": ({"de": "datenschutz/", "en": "en/data-protection/"}, ("datenschutz/", "en/privacy-policy/", "en/data-protection/")),
+FOOTER_TARGETS = {
+    "contact": {"de": "kontakt/", "en": "en/contact/"},
+    "imprint": {"de": "impressum/", "en": "en/imprint/"},
+    "privacy": {"de": "datenschutz/", "en": "en/data-protection/"},
 }
+LEGACY_FOOTER_PATHS = (
+    ("kontakt/", "contact"), ("en/contact/", "contact"),
+    ("impressum/", "imprint"), ("en/imprint/", "imprint"),
+    ("datenschutz/", "privacy"), ("en/privacy-policy/", "privacy"), ("en/data-protection/", "privacy"),
+)
+
+
+def footer_destination(path: str, lang: str) -> str | None:
+    """The current company URL for a legacy footer path, or None to leave the link alone."""
+    if not path:
+        return COMPANY_URL
+    for legacy, purpose in LEGACY_FOOTER_PATHS:
+        if path.startswith(legacy):
+            return COMPANY_URL + FOOTER_TARGETS[purpose][lang] + path[len(legacy):]
+    return None
 
 
 def migrate_footer(footer: str, lang: str) -> str:
@@ -542,16 +558,14 @@ def migrate_footer(footer: str, lang: str) -> str:
 
     def relink(link):
         tag, url, path = link[0], link[1], link[2]
-        for targets, legacy_paths in FOOTER_PATHS.values():
-            for legacy in legacy_paths:
-                if path.startswith(legacy):
-                    new_url = COMPANY_URL + targets[lang] + path[len(legacy):]
-                    tag = tag.replace(f'href="{url}"', f'href="{new_url}"')
-                    return tag.replace('lang="de"', 'lang="en"') if lang == "en" else tag
-        return tag.replace(f'href="{url}"', f'href="{COMPANY_URL}"') if path == "" else tag
+        destination = footer_destination(path, lang)
+        if destination is None:
+            return tag
+        tag = tag.replace(f'href="{url}"', f'href="{destination}"')
+        return tag.replace('lang="de"', 'lang="en"') if lang == "en" else tag
 
     footer = re.sub(r'<a\b[^>]*href="((?:' + hosts + r')([^"\n]*))"[^>]*>', relink, footer)
-    return footer.replace("Netresearch DTT GmbH", "Lufox Digital GmbH")
+    return footer.replace("Netresearch DTT GmbH", COMPANY_NAME)
 
 
 def main() -> None:
