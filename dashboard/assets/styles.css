@@ -78,7 +78,7 @@ h1, h2, h3 {
 .toggle {
   background: var(--bg-surface);
   color: var(--fg);
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-strong);
   padding: .5rem 1rem;
   border-radius: 10px;
   cursor: pointer;
@@ -114,7 +114,6 @@ h1, h2, h3 {
 
 .kpi .kpi-value {
   font-size: 1.75rem;
-  font-weight: 600;
   margin-top: .25rem;
   font-family: Manrope, "Helvetica Neue", Arial, sans-serif;
   font-weight: 700;
@@ -161,7 +160,7 @@ h1, h2, h3 {
   min-width: 200px;
   background: var(--bg-surface);
   color: var(--fg);
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-strong);
   padding: .5rem .75rem;
   border-radius: 10px;
   font: inherit;
@@ -315,7 +314,7 @@ main > section > h2 { font-size: 1.4rem; }
   align-items: center;
   min-height: 44px;
   padding: 0 1.1rem;
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-strong);
   border-radius: 10px;
   background: var(--bg-surface);
   color: var(--fg);
