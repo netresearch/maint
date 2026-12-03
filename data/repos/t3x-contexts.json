@@ -13,7 +13,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2013-03-11T14:10:52Z",
-  "pushed_at": "2026-12-01T17:48:18Z",
+  "pushed_at": "2026-12-03T03:23:24Z",
   "updated_at": "2026-11-12T09:56:06Z",
   "composer_name": "netresearch/contexts",
   "lifetime": {
@@ -22,36 +22,36 @@
     "watchers": 10,
     "network": 11,
     "open_issues_plus_prs": 2,
-    "commits": 677,
+    "commits": 679,
     "issues_open": 1,
     "issues_closed": 23,
     "prs_open": 1,
-    "prs_merged": 179,
+    "prs_merged": 180,
     "prs_closed_unmerged": 38,
     "issues_total": 24,
     "releases": 14,
     "release_downloads": 168,
     "contributors": 14,
     "external_contributors": 7,
-    "packagist_downloads": 35523,
+    "packagist_downloads": 35589,
     "ghcr_downloads": 0,
     "dependents_repos": 5,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 42,
+    "commits": 44,
     "issues_opened": 0,
-    "prs_opened": 19,
-    "prs_merged": 19,
+    "prs_opened": 20,
+    "prs_merged": 20,
     "releases": 2,
-    "packagist_downloads": 6125,
+    "packagist_downloads": 6139,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 1819,
+    "clones_total": 1851,
     "clones_unique": 167,
-    "views_total": 10,
-    "views_unique": 10,
+    "views_total": 12,
+    "views_unique": 12,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -103,20 +103,20 @@
         "uniques": 1
       },
       {
+        "path": "/netresearch/t3x-contexts/issues/19",
+        "title": "/issues/19",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/netresearch/t3x-contexts/issues/27",
         "title": "/issues/27",
         "count": 1,
         "uniques": 1
       },
       {
-        "path": "/netresearch/t3x-contexts/pull/241",
-        "title": "/pull/241",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-contexts/releases",
-        "title": "/releases",
+        "path": "/netresearch/t3x-contexts/issues/48",
+        "title": "/issues/48",
         "count": 1,
         "uniques": 1
       }
@@ -136,7 +136,7 @@
     },
     {
       "login": "renovate[bot]",
-      "contributions": 86,
+      "contributions": 87,
       "url": "https://github.com/apps/renovate"
     },
     {
@@ -160,14 +160,14 @@
       "url": "https://github.com/copitz"
     },
     {
+      "login": "netresearch-project-bot[bot]",
+      "contributions": 9,
+      "url": "https://github.com/apps/netresearch-project-bot"
+    },
+    {
       "login": "dependabot[bot]",
       "contributions": 8,
       "url": "https://github.com/apps/dependabot"
-    },
-    {
-      "login": "netresearch-project-bot[bot]",
-      "contributions": 8,
-      "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
       "login": "github-actions[bot]",
@@ -182,9 +182,9 @@
   ],
   "packagist": {
     "name": "netresearch/contexts",
-    "total": 35523,
-    "monthly": 6125,
-    "daily": 219,
+    "total": 35589,
+    "monthly": 6139,
+    "daily": 57,
     "url": "https://packagist.org/packages/netresearch/contexts"
   },
   "ghcr": null,
@@ -193,7 +193,7 @@
     "packages": 0,
     "url": "https://github.com/netresearch/t3x-contexts/network/dependents"
   },
-  "estimated_downstream_reach": 256,
-  "blast_radius": 256,
+  "estimated_downstream_reach": 257,
+  "blast_radius": 257,
   "archived": false
 }

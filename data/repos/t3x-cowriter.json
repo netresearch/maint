@@ -19,7 +19,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2023-01-14T19:41:07Z",
-  "pushed_at": "2026-12-01T17:44:53Z",
+  "pushed_at": "2026-12-02T12:00:44Z",
   "updated_at": "2026-11-12T11:40:28Z",
   "composer_name": "netresearch/t3-cowriter",
   "lifetime": {
@@ -39,39 +39,34 @@
     "release_downloads": 737,
     "contributors": 14,
     "external_contributors": 9,
-    "packagist_downloads": 16669,
+    "packagist_downloads": 16673,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 159,
+    "commits": 152,
     "issues_opened": 0,
-    "prs_opened": 58,
-    "prs_merged": 57,
-    "releases": 19,
-    "packagist_downloads": 1564,
+    "prs_opened": 56,
+    "prs_merged": 55,
+    "releases": 18,
+    "packagist_downloads": 1512,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3725,
-    "clones_unique": 350,
-    "views_total": 45,
+    "clones_total": 3480,
+    "clones_unique": 342,
+    "views_total": 21,
     "views_unique": 16,
     "top_referrers": [
       {
         "referrer": "extensions.typo3.org",
-        "count": 12,
+        "count": 10,
         "uniques": 9
       },
       {
         "referrer": "github.com",
         "count": 2,
-        "uniques": 1
-      },
-      {
-        "referrer": "netresearch.github.io",
-        "count": 1,
         "uniques": 1
       }
     ],
@@ -79,43 +74,19 @@
       {
         "path": "/netresearch/t3x-cowriter",
         "title": "Overview",
-        "count": 14,
-        "uniques": 9
+        "count": 7,
+        "uniques": 6
       },
       {
         "path": "/netresearch/t3x-cowriter/blob/main/README.md",
         "title": "/blob/main/README.md",
-        "count": 4,
-        "uniques": 4
+        "count": 6,
+        "uniques": 6
       },
       {
-        "path": "/netresearch/t3x-cowriter/issues",
-        "title": "/issues",
-        "count": 4,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/t3x-cowriter/issues/16",
-        "title": "/issues/16",
-        "count": 3,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-cowriter/releases",
-        "title": "/releases",
-        "count": 3,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-cowriter/releases/tag/v2.0.0",
-        "title": "/releases/tag/v2.0.0",
-        "count": 3,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-cowriter/releases/tag/v2.0.0-alpha.1",
-        "title": "/releases/tag/v2.0.0-alpha.1",
-        "count": 3,
+        "path": "/netresearch/t3x-cowriter/actions/workflows/harness-verify.yml",
+        "title": "/actions/workflows/harness-verify.yml",
+        "count": 1,
         "uniques": 1
       },
       {
@@ -133,6 +104,30 @@
       {
         "path": "/netresearch/t3x-cowriter/blob/main/Documentation/Images/CowriterHero.png",
         "title": "/blob/main/Documentation/Images/CowriterHero.png",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/netresearch/t3x-cowriter/blob/main/ext_conf_template.txt",
+        "title": "/blob/main/ext_conf_template.txt",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/netresearch/t3x-cowriter/issues",
+        "title": "/issues",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/netresearch/t3x-cowriter/tree/main/.ddev",
+        "title": "/tree/main/.ddev",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/netresearch/t3x-cowriter/tree/main/.ddev/web-build",
+        "title": "/tree/main/.ddev/web-build",
         "count": 1,
         "uniques": 1
       }
@@ -198,9 +193,9 @@
   ],
   "packagist": {
     "name": "netresearch/t3-cowriter",
-    "total": 16669,
-    "monthly": 1564,
-    "daily": 0,
+    "total": 16673,
+    "monthly": 1512,
+    "daily": 3,
     "url": "https://packagist.org/packages/netresearch/t3-cowriter"
   },
   "ghcr": null,

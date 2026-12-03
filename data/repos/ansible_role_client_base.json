@@ -47,9 +47,15 @@
   "traffic_14d": {
     "clones_total": 59,
     "clones_unique": 45,
-    "views_total": 7,
-    "views_unique": 6,
-    "top_referrers": [],
+    "views_total": 8,
+    "views_unique": 7,
+    "top_referrers": [
+      {
+        "referrer": "Google",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
     "top_paths": [
       {
         "path": "/netresearch/ansible_role_client_base/blob/main/requirements.txt",
@@ -66,8 +72,8 @@
       {
         "path": "/netresearch/ansible_role_client_base/actions/workflows/ghcr.yml",
         "title": "/actions/workflows/ghcr.yml",
-        "count": 1,
-        "uniques": 1
+        "count": 2,
+        "uniques": 2
       },
       {
         "path": "/netresearch/ansible_role_client_base/commits/main/requirements.txt",

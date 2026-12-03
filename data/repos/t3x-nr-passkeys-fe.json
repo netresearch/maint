@@ -30,7 +30,7 @@
     "release_downloads": 248,
     "contributors": 4,
     "external_contributors": 0,
-    "packagist_downloads": 7707,
+    "packagist_downloads": 7789,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -41,15 +41,20 @@
     "prs_opened": 23,
     "prs_merged": 22,
     "releases": 0,
-    "packagist_downloads": 2459,
+    "packagist_downloads": 2421,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5604,
-    "clones_unique": 338,
-    "views_total": 9,
-    "views_unique": 6,
+    "clones_total": 5779,
+    "clones_unique": 348,
+    "views_total": 15,
+    "views_unique": 7,
     "top_referrers": [
+      {
+        "referrer": "Google",
+        "count": 1,
+        "uniques": 1
+      },
       {
         "referrer": "extensions.typo3.org",
         "count": 1,
@@ -65,8 +70,20 @@
       {
         "path": "/netresearch/t3x-nr-passkeys-fe",
         "title": "Overview",
-        "count": 6,
-        "uniques": 6
+        "count": 9,
+        "uniques": 7
+      },
+      {
+        "path": "/netresearch/t3x-nr-passkeys-fe/blob/main/AGENTS.md",
+        "title": "/blob/main/AGENTS.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/netresearch/t3x-nr-passkeys-fe/blob/main/CLAUDE.md",
+        "title": "/blob/main/CLAUDE.md",
+        "count": 1,
+        "uniques": 1
       },
       {
         "path": "/netresearch/t3x-nr-passkeys-fe/blob/main/Documentation/Configuration/Index.rst",
@@ -83,6 +100,12 @@
       {
         "path": "/netresearch/t3x-nr-passkeys-fe/blob/main/Documentation/QuickStart/Index.rst",
         "title": "/blob/main/Documentation/QuickStart/Index.rst",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/netresearch/t3x-nr-passkeys-fe/issues",
+        "title": "/issues",
         "count": 1,
         "uniques": 1
       }
@@ -118,9 +141,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-passkeys-fe",
-    "total": 7707,
-    "monthly": 2459,
-    "daily": 61,
+    "total": 7789,
+    "monthly": 2421,
+    "daily": 71,
     "url": "https://packagist.org/packages/netresearch/nr-passkeys-fe"
   },
   "ghcr": null,
