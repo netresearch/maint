@@ -107,6 +107,10 @@
     const style = getComputedStyle(document.documentElement);
     const chartText = style.getPropertyValue('--fg').trim();
     const chartGrid = style.getPropertyValue('--border').trim();
+    // Brand blue is the same in both schemes; the other two series follow the
+    // theme (ink and the strong grey) and are updated by navigation.js.
+    const chartBlue = '#2563EB';
+    const chartMuted = style.getPropertyValue('--border-strong').trim();
     const axes = {
       responsive: true,
       maintainAspectRatio: false,
@@ -124,8 +128,8 @@
         data: {
           labels,
           datasets: [
-            { label: historyTable.rows[0].cells[1].textContent, data: column(1), borderColor: '#2F99A4', tension: 0.2 },
-            { label: historyTable.rows[0].cells[2].textContent, data: column(2), borderColor: '#FF4D00', tension: 0.2 },
+            { label: historyTable.rows[0].cells[1].textContent, data: column(1), borderColor: chartBlue, tension: 0.2 },
+            { label: historyTable.rows[0].cells[2].textContent, data: column(2), borderColor: chartMuted, themeColor: 'muted', tension: 0.2 },
             { label: historyTable.rows[0].cells[3].textContent, data: column(3), borderColor: chartText, themeColor: 'foreground', tension: 0.2 },
           ],
         },
@@ -140,8 +144,8 @@
         data: {
           labels,
           datasets: [
-            { label: historyTable.rows[0].cells[4].textContent, data: column(4), backgroundColor: '#2F99A4' },
-            { label: historyTable.rows[0].cells[5].textContent, data: column(5), backgroundColor: '#FF4D00' },
+            { label: historyTable.rows[0].cells[4].textContent, data: column(4), backgroundColor: chartBlue },
+            { label: historyTable.rows[0].cells[5].textContent, data: column(5), backgroundColor: chartMuted, themeColor: 'muted' },
             { label: historyTable.rows[0].cells[6].textContent, data: column(6), backgroundColor: chartText, themeColor: 'foreground' },
           ],
         },

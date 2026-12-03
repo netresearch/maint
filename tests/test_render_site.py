@@ -129,22 +129,44 @@ def test_error_assets_follow_the_configured_deployment_path(rendered, monkeypatc
     assert soup.select_one(f'main a[href="{site_url}de/"]')
 
 
+# The footer of an archive written before the Lufox rename, as published on
+# gh-pages (snapshot/2026-04-22), with the German paths early English archives used.
+LEGACY_FOOTER = """<footer class="site-footer">
+    <div class="container">
+      <p>
+        &copy; 2026
+        <a href="https://www.netresearch.de/">Netresearch DTT GmbH</a>
+        &middot;
+        <a href="https://www.netresearch.de/kontakt/?utm_source=github-pages&amp;utm_medium=referral&amp;utm_campaign=impact-dashboard&amp;utm_content=footer" data-cta="business" data-cta-position="footer">Contact</a>
+        &middot;
+        <a href="https://www.netresearch.de/impressum/" lang="de">Imprint</a>
+        &middot;
+        <a href="https://www.netresearch.de/{privacy}" lang="de">Privacy</a>
+        &middot;
+        <a href="https://github.com/netresearch/maint">Source code</a>
+      </p>
+    </div>
+  </footer>"""
+
+
+@pytest.mark.parametrize("privacy", ["datenschutz/", "en/privacy-policy/"])
 @pytest.mark.parametrize("locale,prefix", [("en", ""), ("de", "de/")])
-def test_archived_footer_links_follow_language_without_changing_main(rendered, locale, prefix):
+def test_archived_footer_links_follow_language_without_changing_main(rendered, locale, prefix, privacy):
     root, renderer = rendered
     target = root / prefix / "snapshot/2026-10-24/index.html"
-    legacy = target.read_text().replace("https://www.netresearch.de/en/contact/", "https://www.netresearch.de/kontakt/")
-    legacy = legacy.replace("https://www.netresearch.de/en/imprint/", "https://www.netresearch.de/impressum/")
-    legacy = legacy.replace("https://www.netresearch.de/en/privacy-policy/", "https://www.netresearch.de/datenschutz/")
-    legacy = legacy.replace('lang="en">Imprint', 'lang="de">Imprint').replace('lang="en">Privacy', 'lang="de">Privacy')
+    legacy = re.sub(r'<footer\b[\s\S]*?</footer>', lambda _: LEGACY_FOOTER.format(privacy=privacy), target.read_text(), count=1)
     target.write_text(legacy)
     renderer.main()
     migrated = target.read_text()
     assert re.search(r'<main\b[\s\S]*?</main>', migrated).group() == re.search(r'<main\b[\s\S]*?</main>', legacy).group()
     footer = BeautifulSoup(migrated, "html.parser").footer
-    expected = ("en/contact/", "en/imprint/", "en/privacy-policy/") if locale == "en" else ("kontakt/", "impressum/", "datenschutz/")
+    expected = ("en/contact/", "en/imprint/", "en/data-protection/") if locale == "en" else ("kontakt/", "impressum/", "datenschutz/")
     for suffix in expected:
-        assert footer.select_one(f'a[href^="https://www.netresearch.de/{suffix}"]')
+        assert footer.select_one(f'a[href^="https://www.lufox.de/{suffix}"]')
+    assert footer.select_one('a[href="https://www.lufox.de/"]').get_text() == "Lufox Digital GmbH"
+    assert "netresearch.de" not in str(footer)
+    assert "utm_content=footer" in footer.select_one('a[data-cta="business"]')["href"]
+    assert footer.select_one('a[href="https://github.com/netresearch/maint"]')
     for link in footer.select("a[lang]"):
         assert link["lang"] == locale
     renderer.main()

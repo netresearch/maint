@@ -1,28 +1,33 @@
-/* Netresearch branding 3.1.0: separate light/dark tokens and AAA text roles. */
+/* Lufox tokens (lufox-branding colors.md): separate light/dark values and AAA
+ * text roles. Link and label text is ink, not brand blue: the contrast gate
+ * requires 7:1 and #2563EB reaches 5.17:1 on white. Brand blue stays for focus
+ * rings, borders and chart marks. #2A2D34 (dark raised surface) is derived;
+ * the skill has no token for it. */
 :root {
-
-  --nr-primary:#2F99A4; --nr-accent:#FF4D00; --nr-text:#585961;
-  --nr-teal:var(--nr-primary); --nr-orange:var(--nr-accent); --nr-gray:var(--nr-text);
-  --bg:#FFFFFF; --bg-surface:#FFFFFF; --bg-surface-2:#F5F5F5;
-  --fg:#4D4F57; --fg-muted:#4D4F57; --border:#CCCDCC; --border-strong:#8A8B93;
+  --nr-primary:#2563EB; --nr-accent:#2563EB; --nr-text:#3D4048;
+  --bg:#FFFFFF; --bg-surface:#FFFFFF; --bg-surface-2:#F5F3EE;
+  --fg:#15171C; --fg-muted:#3D4048; --border:#15171C1F; --border-strong:#5F626A;
   --accent:var(--nr-primary); --accent-2:var(--nr-accent);
-  --accent-ink:#0A5057; --accent-2-ink:#9A2E00; --accent-fill:#15585E;
-  --focus:#15585E;
+  --accent-ink:#15171C; --accent-2-ink:#15171C;
+  --accent-fill:#15171C; --accent-fill-hover:#3D4048; --on-accent-fill:#FFFFFF;
+  --hero-bg:#15171C; --focus:#2563EB;
 }
-@media(prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
-
-  --bg:#14181B; --bg-surface:#1E2429; --bg-surface-2:#252D33;
-  --fg:#E8EDEF; --fg-muted:#CDD3D7; --border:#2A3238; --border-strong:#6B7680;
-  --accent-ink:#7FD6E0; --accent-2-ink:#FFB394; --accent-fill:#15585E; --focus:#7FD6E0;
+@media screen and (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+  --bg:#15171C; --bg-surface:#1F2228; --bg-surface-2:#2A2D34;
+  --fg:#F5F3EE; --fg-muted:#C5C7CC; --border:#F5F3EE29; --border-strong:#9A9DA4;
+  --accent-ink:#F5F3EE; --accent-2-ink:#F5F3EE;
+  --accent-fill:#F5F3EE; --accent-fill-hover:#C5C7CC; --on-accent-fill:#15171C;
+  --hero-bg:#1F2228; --focus:#60A5FA;
 } }
 :root[data-theme="light"] { color-scheme: light; }
-:root[data-theme="dark"] {
-  color-scheme: dark;
-
-  --bg:#14181B; --bg-surface:#1E2429; --bg-surface-2:#252D33;
-  --fg:#E8EDEF; --fg-muted:#CDD3D7; --border:#2A3238; --border-strong:#6B7680;
-  --accent-ink:#7FD6E0; --accent-2-ink:#FFB394; --accent-fill:#15585E; --focus:#7FD6E0;
-}
+:root[data-theme="dark"] { color-scheme: dark; }
+@media screen { :root[data-theme="dark"] {
+  --bg:#15171C; --bg-surface:#1F2228; --bg-surface-2:#2A2D34;
+  --fg:#F5F3EE; --fg-muted:#C5C7CC; --border:#F5F3EE29; --border-strong:#9A9DA4;
+  --accent-ink:#F5F3EE; --accent-2-ink:#F5F3EE;
+  --accent-fill:#F5F3EE; --accent-fill-hover:#C5C7CC; --on-accent-fill:#15171C;
+  --hero-bg:#1F2228; --focus:#60A5FA;
+} }
 * { box-sizing: border-box; }
 
 html, body {
@@ -30,24 +35,20 @@ html, body {
   padding: 0;
   background: var(--bg);
   color: var(--fg);
-  font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-family: 'IBM Plex Sans', system-ui, sans-serif;
   font-size: 16px;
   line-height: 1.5;
 }
 
-a { color: var(--accent-ink); text-decoration: none; }
-a:hover { text-decoration: underline; }
-
-/* A link sitting inside running text must be distinguishable from that text
- * without relying on colour. Contrast between the link and the surrounding
- * copy is 2.8:1, under the 3:1 that would let colour carry it alone, so links
- * in prose are underlined. Navigation, buttons and pills are not prose and
- * keep their own affordance. */
-p a, dd a, figcaption a, .prose-grid li a { text-decoration: underline; }
+/* Links share the ink colour of the text around them, so colour cannot mark
+ * them: every link in the page body is underlined. Buttons keep their own
+ * shape and the shared header styles its own links. */
+a { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
 
 h1, h2, h3 {
-  font-family: 'Raleway', 'Open Sans', sans-serif;
-  font-weight: 600;
+  font-family: Manrope, "Helvetica Neue", Arial, sans-serif;
+  font-weight: 700;
   margin: 0 0 .5rem;
 }
 
@@ -58,11 +59,11 @@ h1, h2, h3 {
 }
 
 .site-footer {
-  border-top: 1px solid var(--border);
+  border-top: 1px solid #F5F3EE29;
   padding: 32px 0;
-  background:#303239;
-  color:white;
-  --fg-muted:white; --accent-ink:#A4E5EC; --focus:white;
+  background:#15171C;
+  color:#F5F3EE;
+  --fg-muted:#F5F3EE; --accent-ink:#F5F3EE; --focus:#60A5FA;
   font-size: .875rem;
   margin-top: 3rem;
 }
@@ -77,7 +78,7 @@ h1, h2, h3 {
 .toggle {
   background: var(--bg-surface);
   color: var(--fg);
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-strong);
   padding: .5rem 1rem;
   border-radius: 10px;
   cursor: pointer;
@@ -87,7 +88,7 @@ h1, h2, h3 {
 .toggle.active {
   background: var(--accent-fill);
   border-color: var(--accent-fill);
-  color: #fff;
+  color: var(--on-accent-fill);
 }
 
 .kpis {
@@ -113,9 +114,9 @@ h1, h2, h3 {
 
 .kpi .kpi-value {
   font-size: 1.75rem;
-  font-weight: 600;
   margin-top: .25rem;
-  font-family: 'Raleway', sans-serif;
+  font-family: Manrope, "Helvetica Neue", Arial, sans-serif;
+  font-weight: 700;
 }
 
 .cards {
@@ -159,7 +160,7 @@ h1, h2, h3 {
   min-width: 200px;
   background: var(--bg-surface);
   color: var(--fg);
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-strong);
   padding: .5rem .75rem;
   border-radius: 10px;
   font: inherit;
@@ -200,7 +201,7 @@ th {
 
 th.num, td.num { text-align: right; font-variant-numeric: tabular-nums; }
 
-tbody tr:hover { background: rgba(47, 153, 164, 0.08); }
+tbody tr:hover { background: var(--bg-surface-2); }
 
 .pill {
   display: inline-block;
@@ -249,30 +250,9 @@ tbody tr:hover { background: rgba(47, 153, 164, 0.08); }
 .referrer-list li { font-size: .875rem; }
 
 /* ── Local brand fonts ──────────────────────────────────────────────────────
-   Raleway and Open Sans were named in the font stacks but never loaded, so the
-   pages rendered in a system fallback. Served from this origin: no third-party
-   font request, and no layout shift once the file arrives. */
-@font-face {
-  font-family: 'Raleway';
-  src: url('fonts/raleway-latin-600-normal.woff2') format('woff2');
-  font-weight: 600;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Open Sans';
-  src: url('fonts/open-sans-latin-400-normal.woff2') format('woff2');
-  font-weight: 400;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Open Sans';
-  src: url('fonts/open-sans-latin-600-normal.woff2') format('woff2');
-  font-weight: 600;
-  font-display: swap;
-}
-
-/* Lufox fonts used by the shared site shell (Manrope, IBM Plex Sans; SIL OFL 1.1,
-   licences next to the files). Served from this origin. */
+   Lufox fonts for the page body and the shared site shell (Manrope, IBM Plex
+   Sans; SIL OFL 1.1, licences next to the files). Served from this origin: no
+   third-party font request. */
 @font-face {
   font-family: 'Manrope';
   src: url('fonts/manrope-latin-700-normal.woff2') format('woff2');
@@ -315,7 +295,7 @@ tbody tr:hover { background: rgba(47, 153, 164, 0.08); }
   top: 1rem;
   z-index: 1100;
   background: var(--accent-fill);
-  color: #fff;
+  color: var(--on-accent-fill);
   padding: .5rem 1rem;
   border-radius: 10px;
 }
@@ -334,20 +314,22 @@ main > section > h2 { font-size: 1.4rem; }
   align-items: center;
   min-height: 44px;
   padding: 0 1.1rem;
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-strong);
   border-radius: 10px;
   background: var(--bg-surface);
   color: var(--fg);
   font: inherit;
+  font-weight: 600;
+  text-decoration: none;
   cursor: pointer;
 }
-.btn:hover { border-color: var(--accent); color: var(--accent-ink); text-decoration: none; }
+.btn:hover { border-color: var(--accent); color: var(--fg); }
 .btn-primary {
   background: var(--accent-fill);
   border-color: var(--accent-fill);
-  color: #fff;
+  color: var(--on-accent-fill);
 }
-.btn-primary:hover { background: #14555C; border-color: #14555C; color: #fff; }
+.btn-primary:hover { background: var(--accent-fill-hover); border-color: var(--accent-fill-hover); color: var(--on-accent-fill); }
 
 .prose-grid {
   display: grid;
@@ -423,14 +405,16 @@ th[data-sort][aria-sort="ascending"]::after { content: " ▴"; }
 
 body { overflow-wrap:anywhere; }
 main *, .grid > * { min-width:0; }
-button, input, select { min-height:48px; border-color:var(--border-strong); font-family:'Open Sans',sans-serif; }
-button { font-family:Raleway,sans-serif; }
+button, input, select { min-height:48px; border-color:var(--border-strong); font-family:'IBM Plex Sans',system-ui,sans-serif; }
 .table-wrap:focus-visible, :focus-visible { outline:3px solid var(--focus); outline-offset:3px; }
-.hero { background:linear-gradient(125deg,#15585E,#0A5057,#06383D); color:white; --fg:white; --fg-muted:white; --accent-ink:white; --bg-surface:#0A5057; --bg-surface-2:#0A5057; --border-strong:white; --focus:white; padding:32px; border-radius:24px; }
-.hero h1,.hero p { color:white; }
-.hero .btn { border-color:white; }
-.hero .btn:hover { color:white; background:#06383D; }
-.site-footer p { color:white; }
+/* Title panel of repository and snapshot pages, matching the shared .nr-hero:
+ * ink (dark: #1F2228) with white text, white outline buttons and a white
+ * primary button. No gradient. */
+.hero { background:var(--hero-bg); color:#FFFFFF; --fg:#FFFFFF; --fg-muted:#FFFFFF; --accent-ink:#FFFFFF; --bg-surface:var(--hero-bg); --bg-surface-2:#2A2D34; --border:#F5F3EE29; --border-strong:#FFFFFF; --accent-fill:#FFFFFF; --accent-fill-hover:#F5F3EE; --on-accent-fill:#15171C; --focus:#FFFFFF; padding:32px; border-radius:24px; }
+.hero h1,.hero p { color:#FFFFFF; }
+.hero .btn { border-color:#FFFFFF; }
+.hero .btn:hover { color:#15171C; background:#F5F3EE; border-color:#F5F3EE; }
+.site-footer p { color:#F5F3EE; }
 .warning,.notice { background:var(--bg-surface); }
 @media(max-width:760px) {
  .container { padding:16px; }
@@ -441,5 +425,4 @@ button { font-family:Raleway,sans-serif; }
 }
 
 html { scroll-padding-top:88px; }
-@font-face { font-family:Raleway; src:url("fonts/raleway-latin-700-normal.woff2") format("woff2"); font-weight:700; font-display:swap; }
 @media(max-width:1023.98px) { html { scroll-padding-top:80px; } }

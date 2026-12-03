@@ -23,7 +23,7 @@
   {%- endif %}
 
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Netresearch Open Source Impact">
+  <meta property="og:site_name" content="Lufox Open Source Impact">
   <meta property="og:locale" content="{{ t.og_locale }}">
   <meta property="og:title" content="{{ page_title }}">
   <meta property="og:description" content="{{ page_description }}">
@@ -59,13 +59,13 @@
     <div class="container">
       <p>
         &copy; {{ current_year }}
-        <a href="https://www.netresearch.de/">{{ t.footer.company }}</a>
+        <a href="https://www.lufox.de/">{{ t.footer.company }}</a>
         &middot;
         <a href="{{ contact.footer }}" data-cta="business" data-cta-position="footer">{{ t.footer.contact }}</a>
         &middot;
-        <a href="https://www.netresearch.de/{{ 'en/imprint/' if t.lang == 'en' else 'impressum/' }}" lang="{{ t.lang }}">{{ t.footer.imprint }}</a>
+        <a href="https://www.lufox.de/{{ 'en/imprint/' if t.lang == 'en' else 'impressum/' }}" lang="{{ t.lang }}">{{ t.footer.imprint }}</a>
         &middot;
-        <a href="https://www.netresearch.de/{{ 'en/privacy-policy/' if t.lang == 'en' else 'datenschutz/' }}" lang="{{ t.lang }}">{{ t.footer.privacy }}</a>
+        <a href="https://www.lufox.de/{{ 'en/data-protection/' if t.lang == 'en' else 'datenschutz/' }}" lang="{{ t.lang }}">{{ t.footer.privacy }}</a>
         &middot;
         <a href="https://github.com/netresearch/maint">{{ t.footer.source }}</a>
       </p>

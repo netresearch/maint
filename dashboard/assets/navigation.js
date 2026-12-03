@@ -4,6 +4,7 @@
     const style = getComputedStyle(root);
     const color = style.getPropertyValue('--fg').trim();
     const border = style.getPropertyValue('--border').trim();
+    const muted = style.getPropertyValue('--border-strong').trim();
     document.querySelectorAll('canvas').forEach((canvas) => {
       const chart = window.Chart?.getChart(canvas);
       if (!chart) return;
@@ -16,6 +17,9 @@
         if (dataset.themeColor === 'foreground') {
           dataset.borderColor = color;
           dataset.backgroundColor = color;
+        } else if (dataset.themeColor === 'muted') {
+          dataset.borderColor = muted;
+          dataset.backgroundColor = muted;
         }
       }
       chart.update('none');
