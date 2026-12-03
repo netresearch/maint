@@ -212,11 +212,9 @@ async function responsiveIssues(page, width) {
     scroll: document.documentElement.scrollWidth,
     body: getComputedStyle(document.body).fontFamily,
     heading: getComputedStyle(document.querySelector('h1')).fontFamily,
-    // The shared landing-page title family sets its own font.
-    sharedTitle: Boolean(document.querySelector('h1')?.closest('.nr-hero')),
   }));
   if (state.scroll > width + 1) issues.push(`${width}px: document grows to ${state.scroll}px`);
-  if (!state.body.includes('Open Sans') || !state.heading.includes(state.sharedTitle ? 'Manrope' : 'Raleway')) issues.push('Brand fonts not applied');
+  if (!state.body.includes('IBM Plex Sans') || !state.heading.includes('Manrope')) issues.push('Brand fonts not applied');
   return issues;
 }
 

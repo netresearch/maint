@@ -50,7 +50,7 @@ from site_shell import render_header, render_page_navigation
 DASHBOARD = ROOT / "dashboard"
 OUTPUT_DIR = Path(os.environ.get("OUTPUT_DIR", "build"))
 SITE_URL = os.environ.get("SITE_URL", "https://netresearch.github.io/maint/")
-COMPANY_URL = "https://www.netresearch.de/"
+COMPANY_URL = "https://www.lufox.de/"
 
 LANGS = ("en", "de")
 
@@ -97,7 +97,7 @@ REACH_WEIGHTS = [
 # reachable at their URLs; only the list is trimmed.
 SNAPSHOT_LINKS = 30
 
-CONTACT_BASE = {"de": "https://www.netresearch.de/kontakt/", "en": "https://www.netresearch.de/en/contact/"}
+CONTACT_BASE = {"de": "https://www.lufox.de/kontakt/", "en": "https://www.lufox.de/en/contact/"}
 
 
 def contact_url(position: str, lang: str) -> str:
@@ -271,8 +271,8 @@ def json_ld_for(t: dict, snapshot: dict, canonical: str) -> str:
     organisation = {
         SCHEMA_TYPE: "Organization",
         "@id": f"{SITE_URL}#organization",
-        "name": "Netresearch DTT GmbH",
-        "url": "https://www.netresearch.de/",
+        "name": "Lufox Digital GmbH",
+        "url": COMPANY_URL,
     }
     dataset = {
         SCHEMA_TYPE: "Dataset",
@@ -464,7 +464,7 @@ def write_csv(rows: list[dict], path: Path) -> None:
 
 DICTIONARY = {
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Netresearch DTT GmbH",
+    "attribution": "Lufox Digital GmbH",
     "fields": {
         "stars": {"kind": "point-in-time", "meaning": "GitHub stargazers at collection time."},
         "forks": {"kind": "point-in-time", "meaning": "GitHub forks at collection time."},
@@ -518,15 +518,40 @@ def migrate_snapshot_shell(markup: str, header: str, base: str, bootstrap: str, 
     script = f'{base}assets/site-shell/site-shell.js'
     if f'src="{script}"' not in markup:
         markup = markup.replace("</body>", f'<script src="{script}" defer></script>\n</body>', 1)
-    if lang == "en":
-        def localize_footer(match):
-            footer = match[0]
-            for old, new in (("kontakt/", "en/contact/"), ("impressum/", "en/imprint/"), ("datenschutz/", "en/privacy-policy/")):
-                pattern = r'<a\b[^>]*href="https://www\.netresearch\.de/' + re.escape(old) + r'[^"\n]*"[^>]*>'
-                footer = re.sub(pattern, lambda link, old=old, new=new: link[0].replace(COMPANY_URL + old, COMPANY_URL + new).replace('lang="de"', 'lang="en"'), footer)
-            return footer
-        markup = re.sub(r'<footer\b[^>]*>[\s\S]*?</footer>', localize_footer, markup)
+    markup = re.sub(r'<footer\b[^>]*>[\s\S]*?</footer>', lambda match: migrate_footer(match[0], lang), markup)
     return markup
+
+
+# Footer destinations of archived pages, by purpose. Archives written before the
+# Lufox rename link the company, contact and legal pages on www.netresearch.de;
+# early English archives also use the German paths.
+LEGACY_COMPANY_HOSTS = ("https://www.netresearch.de/", COMPANY_URL)
+FOOTER_PATHS = {
+    "contact": ({"de": "kontakt/", "en": "en/contact/"}, ("kontakt/", "en/contact/")),
+    "imprint": ({"de": "impressum/", "en": "en/imprint/"}, ("impressum/", "en/imprint/")),
+    "privacy": ({"de": "datenschutz/", "en": "en/data-protection/"}, ("datenschutz/", "en/privacy-policy/", "en/data-protection/")),
+}
+
+
+def migrate_footer(footer: str, lang: str) -> str:
+    """Point archived footer links at the current company site in the page's language.
+
+    Footer chrome only: the archived figures, citation and metadata stay as they were.
+    """
+    hosts = "|".join(re.escape(host) for host in LEGACY_COMPANY_HOSTS)
+
+    def relink(link):
+        tag, url, path = link[0], link[1], link[2]
+        for targets, legacy_paths in FOOTER_PATHS.values():
+            for legacy in legacy_paths:
+                if path.startswith(legacy):
+                    new_url = COMPANY_URL + targets[lang] + path[len(legacy):]
+                    tag = tag.replace(f'href="{url}"', f'href="{new_url}"')
+                    return tag.replace('lang="de"', 'lang="en"') if lang == "en" else tag
+        return tag.replace(f'href="{url}"', f'href="{COMPANY_URL}"') if path == "" else tag
+
+    footer = re.sub(r'<a\b[^>]*href="((?:' + hosts + r')([^"\n]*))"[^>]*>', relink, footer)
+    return footer.replace("Netresearch DTT GmbH", "Lufox Digital GmbH")
 
 
 def main() -> None:

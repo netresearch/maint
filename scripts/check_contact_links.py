@@ -32,7 +32,7 @@ def check_contact_links(markup: str, lang: str) -> list[str]:
         except ValueError:
             problems.append(f"business CTA has an invalid URL: {href}")
             continue
-        if target.scheme != "https" or target.netloc != "www.netresearch.de" or target.path != expected_path:
+        if target.scheme != "https" or target.netloc != "www.lufox.de" or target.path != expected_path:
             problems.append(f"business CTA has an incorrect destination for {lang}: {href}")
         params = parse_qs(target.query, keep_blank_values=True)
         for param in REQUIRED_PARAMS:
