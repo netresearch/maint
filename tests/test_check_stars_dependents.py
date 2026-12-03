@@ -17,13 +17,13 @@ def scan(monkeypatch, tmp_path):
             saved_repo["dependents"] = list(known)
             saved_repo["dependents_scope"] = scope
         state_file = tmp_path / "state.json"
-        initial = {"repos": {"netresearch/example": saved_repo},
+        initial = {"repos": {"lufox-digital/example": saved_repo},
                    "last_run": None if first_run else "2026-10-27T00:00:00"}
         initial[check_stars.DEFERRED_GIVEUP_STREAK_KEY] = 1
         state_file.write_text(json.dumps(initial))
         messages, lookups = [], []
-        repo = {"name": "example", "full_name": "netresearch/example",
-                "url": "https://github.com/netresearch/example",
+        repo = {"name": "example", "full_name": "lufox-digital/example",
+                "url": "https://github.com/lufox-digital/example",
                 "stargazers_count": 0, "is_empty": False, "archived": False}
         monkeypatch.setattr(check_stars, "STATE_FILE", state_file)
         monkeypatch.setattr(check_stars, "GITHUB_TOKEN", "synthetic-test-token")
@@ -66,7 +66,7 @@ def test_unchanged_dependents_need_no_metadata_requests(scan):
     messages, lookups, state = scan(["consumer/old"], ["consumer/old"])
     assert lookups == []
     assert messages == []
-    assert state["repos"]["netresearch/example"]["dependents"] == ["consumer/old"]
+    assert state["repos"]["lufox-digital/example"]["dependents"] == ["consumer/old"]
 
 
 def test_only_new_dependent_is_enriched_with_the_same_message(scan):
@@ -75,11 +75,11 @@ def test_only_new_dependent_is_enriched_with_the_same_message(scan):
     assert len(messages) == 1
     text, html_body = messages[0]
     assert text.splitlines()[1] == (
-        "📦 [example](https://github.com/netresearch/example) new dependent: "
+        "📦 [example](https://github.com/lufox-digital/example) new dependent: "
         "[consumer/new](https://github.com/consumer/new) (7 ⭐, 2 🍴)")
     assert "📦 1 dependent" in text.splitlines()[0]
     assert '<a href="https://github.com/consumer/new">consumer/new</a> (7 ⭐, 2 🍴)' in html_body
-    assert set(state["repos"]["netresearch/example"]["dependents"]) == {
+    assert set(state["repos"]["lufox-digital/example"]["dependents"]) == {
         "consumer/old", "consumer/new"}
 
 
@@ -89,21 +89,21 @@ def test_silent_baselines_do_not_fetch_unused_metadata(scan, first_run, tracking
                                     tracking=tracking)
     assert lookups == []
     assert messages == []
-    assert state["repos"]["netresearch/example"]["dependents"] == ["consumer/existing"]
+    assert state["repos"]["lufox-digital/example"]["dependents"] == ["consumer/existing"]
 
 
 def test_dependents_read_with_an_older_scope_are_a_silent_baseline(scan):
     messages, lookups, state = scan(["consumer/old", "consumer/missed"], ["consumer/old"], scope=None)
     assert lookups == []
     assert messages == [], "dependents the old scrape could not see are not new"
-    saved = state["repos"]["netresearch/example"]
+    saved = state["repos"]["lufox-digital/example"]
     assert set(saved["dependents"]) == {"consumer/old", "consumer/missed"}
     assert saved["dependents_scope"] == check_stars.DEPENDENTS_SCOPE
 
 
 def test_failed_scrape_keeps_the_older_scope(scan):
     _, _, state = scan([], ["consumer/old"], valid_page=False, scope=None)
-    saved = state["repos"]["netresearch/example"]
+    saved = state["repos"]["lufox-digital/example"]
     assert saved["dependents"] == ["consumer/old"]
     assert saved["dependents_scope"] is None, "no baseline was taken with the current scope"
 
@@ -113,7 +113,7 @@ def test_suspicious_empty_read_keeps_the_older_scope(scan):
     # it is no baseline either: the next run baselines again, silently.
     messages, _, state = scan([], ["consumer/old"], scope=None)
     assert messages == []
-    saved = state["repos"]["netresearch/example"]
+    saved = state["repos"]["lufox-digital/example"]
     assert saved["dependents"] == ["consumer/old"]
     assert saved["dependents_scope"] is None
 
@@ -122,7 +122,7 @@ def test_metadata_http_failure_keeps_the_existing_zero_count_message(scan):
     messages, lookups, state = scan(["consumer/new"], metadata_error=requests.HTTPError("offline"))
     assert lookups == ["https://api.github.com/repos/consumer/new"]
     assert "(0 ⭐, 0 🍴)" in messages[0][0]
-    assert state["repos"]["netresearch/example"]["dependents"] == ["consumer/new"]
+    assert state["repos"]["lufox-digital/example"]["dependents"] == ["consumer/new"]
 
 
 def test_metadata_authorization_failure_is_still_fatal_for_a_new_dependent(scan):
@@ -135,14 +135,14 @@ def test_empty_or_unrecognized_page_preserves_known_dependents(scan, valid_page)
     messages, lookups, state = scan([], ["consumer/old"], valid_page=valid_page)
     assert lookups == []
     assert messages == []
-    assert state["repos"]["netresearch/example"]["dependents"] == ["consumer/old"]
+    assert state["repos"]["lufox-digital/example"]["dependents"] == ["consumer/old"]
 
 
 def test_removal_is_saved_without_enriching_the_remaining_dependent(scan):
     messages, lookups, state = scan(["consumer/keep"], ["consumer/keep", "consumer/removed"])
     assert lookups == []
     assert messages == []
-    assert state["repos"]["netresearch/example"]["dependents"] == ["consumer/keep"]
+    assert state["repos"]["lufox-digital/example"]["dependents"] == ["consumer/keep"]
 
 
 RUN_ENV = ("GITHUB_SERVER_URL", "GITHUB_REPOSITORY", "GITHUB_RUN_ID")
@@ -150,19 +150,19 @@ RUN_ENV = ("GITHUB_SERVER_URL", "GITHUB_REPOSITORY", "GITHUB_RUN_ID")
 
 def test_digest_cap_and_reconciled_state_are_unchanged(scan, monkeypatch):
     monkeypatch.setenv("GITHUB_SERVER_URL", "https://github.com")
-    monkeypatch.setenv("GITHUB_REPOSITORY", "netresearch/maint")
+    monkeypatch.setenv("GITHUB_REPOSITORY", "lufox-digital/maint")
     monkeypatch.setenv("GITHUB_RUN_ID", "123")
     names = [f"consumer/new-{number}" for number in range(check_stars.MAX_DIGEST_LINES + 3)]
     messages, lookups, state = scan(names)
     assert len(messages) == 1, "all events of a run must go out as one digest"
     text, _ = messages[0]
     lines = text.splitlines()
-    assert lines[0].startswith("📊 netresearch since 2026-10-27 00:00 UTC: "), \
+    assert lines[0].startswith("📊 lufox-digital since 2026-10-27 00:00 UTC: "), \
         "the header names the window since the previous completed run"
     assert f"📦 {len(names)} dependents" in lines[0], "the summary counts every event, not only the shown ones"
     assert len(lines) == 1 + check_stars.MAX_DIGEST_LINES + 1
-    assert lines[-1] == "+3 more, see the [run log](https://github.com/netresearch/maint/actions/runs/123)"
-    assert set(state["repos"]["netresearch/example"]["dependents"]) == set(names)
+    assert lines[-1] == "+3 more, see the [run log](https://github.com/lufox-digital/maint/actions/runs/123)"
+    assert set(state["repos"]["lufox-digital/example"]["dependents"]) == set(names)
     assert len(lookups) == len(names)
 
 
@@ -177,7 +177,7 @@ def test_undelivered_digest_keeps_the_events_for_the_next_run(scan):
     with pytest.raises(check_stars.DigestNotSentError, match="1 event line"):
         scan(["consumer/old", "consumer/new"], ["consumer/old"], send_error=webhook_down)
     state = scan.state
-    assert state["repos"]["netresearch/example"]["dependents"] == ["consumer/old"], \
+    assert state["repos"]["lufox-digital/example"]["dependents"] == ["consumer/old"], \
         "the undelivered dependent must still be new to the next run"
     assert state["last_run"] == "2026-10-27T00:00:00", "the window must keep its start"
     assert state[check_stars.DEFERRED_GIVEUP_STREAK_KEY] == 0, "the scan itself completed"

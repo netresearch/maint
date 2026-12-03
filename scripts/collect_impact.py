@@ -29,7 +29,7 @@ from snapshot_archive import write_snapshot
 
 GITHUB_API = "https://api.github.com"
 GITHUB_WEB = "https://github.com"
-ORG_NAME = os.environ.get("ORG_NAME", "netresearch")
+ORG_NAME = os.environ.get("ORG_NAME", "lufox-digital")
 OUTPUT_DIR = Path(os.environ.get("OUTPUT_DIR", "build"))
 CORE_TOKEN = os.environ["GITHUB_TOKEN"]
 TRAFFIC_TOKEN = os.environ.get("IMPACT_DASHBOARD_PAT") or None

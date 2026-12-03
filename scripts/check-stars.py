@@ -14,7 +14,7 @@ import requests
 from bs4 import BeautifulSoup
 
 GITHUB_API = "https://api.github.com"
-ORG_NAME = os.environ.get("ORG_NAME", "netresearch")
+ORG_NAME = os.environ.get("ORG_NAME", "lufox-digital")
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "")
 MATRIX_WEBHOOK_URL = os.environ["MATRIX_WEBHOOK_URL"]
 STATE_FILE = Path("state/stars-state.json")
@@ -641,10 +641,30 @@ def is_suspicious_empty(current: set, known: set, entity_type: str, repo_name: s
     return False
 
 
+OLD_ORG_NAME = "netresearch"
+
+
+def migrate_renamed_org(state: dict) -> dict:
+    """Carry state kept under the old organisation name over to the new one.
+
+    The organisation was renamed from netresearch to lufox-digital on 2026-12-04.
+    Without this, the first run after the rename finds no stored state for the
+    renamed repositories and reports their existing stars and forks as new.
+    """
+    repos = state.get("repos") or {}
+    prefix = f"{OLD_ORG_NAME}/"
+    for key in [k for k in repos if k.startswith(prefix)]:
+        new_key = f"{ORG_NAME}/{key[len(prefix):]}"
+        if new_key not in repos:
+            repos[new_key] = repos[key]
+        del repos[key]
+    return state
+
+
 def load_state() -> dict:
     """Load previous state from file."""
     if STATE_FILE.exists():
-        return json.loads(STATE_FILE.read_text())
+        return migrate_renamed_org(json.loads(STATE_FILE.read_text()))
     return {"repos": {}, "last_run": None}
 
 
