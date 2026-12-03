@@ -69,7 +69,7 @@ def test_every_page_has_the_shared_header_and_local_navigation(rendered):
         lang = soup.html["lang"]
         assert header.select_one(f'a[hreflang="{lang}"]')
         assert header.select_one(f'a[hreflang="{"de" if lang == "en" else "en"}"]')
-    for name in ("site-shell.css", "site-shell.js", "netresearch-symbol-only.svg"):
+    for name in ("site-shell.css", "site-shell.js", "lufox-symbol-only.svg"):
         assert (root / "assets/site-shell" / name).read_bytes() == (Path(__file__).resolve().parents[1] / "shared/site-shell" / name).read_bytes()
 
 
@@ -124,7 +124,7 @@ def test_error_assets_follow_the_configured_deployment_path(rendered, monkeypatc
     assert soup.select_one(f'link[href="{assets}styles.css"]')
     assert soup.select_one(f'link[href="{assets}site-shell/site-shell.css"]')
     assert soup.select_one(f'script[src="{assets}site-shell/site-shell.js"]')
-    assert soup.select_one(f'header img[src="{assets}site-shell/netresearch-symbol-only.svg"]')
+    assert soup.select_one(f'header img[src="{assets}site-shell/lufox-symbol-only.svg"]')
     assert soup.select_one(f'main a[href="{site_url}"]')
     assert soup.select_one(f'main a[href="{site_url}de/"]')
 
