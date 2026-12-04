@@ -10,7 +10,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2026-04-10T11:16:02Z",
-  "pushed_at": "2026-12-02T00:07:14Z",
+  "pushed_at": "2026-12-04T00:52:24Z",
   "updated_at": "2026-11-23T15:27:35Z",
   "composer_name": null,
   "lifetime": {
@@ -19,11 +19,11 @@
     "watchers": 1,
     "network": 0,
     "open_issues_plus_prs": 3,
-    "commits": 653,
-    "issues_open": 2,
-    "issues_closed": 14,
-    "prs_open": 1,
-    "prs_merged": 243,
+    "commits": 658,
+    "issues_open": 1,
+    "issues_closed": 15,
+    "prs_open": 2,
+    "prs_merged": 245,
     "prs_closed_unmerged": 2,
     "issues_total": 16,
     "releases": 43,
@@ -36,19 +36,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 147,
+    "commits": 152,
     "issues_opened": 3,
-    "prs_opened": 48,
-    "prs_merged": 49,
+    "prs_opened": 51,
+    "prs_merged": 51,
     "releases": 6,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5268,
-    "clones_unique": 454,
-    "views_total": 49,
-    "views_unique": 37,
+    "clones_total": 5115,
+    "clones_unique": 443,
+    "views_total": 43,
+    "views_unique": 31,
     "top_referrers": [
       {
         "referrer": "github.com",
@@ -69,12 +69,6 @@
         "uniques": 7
       },
       {
-        "path": "/netresearch/github-release-skill/releases",
-        "title": "/releases",
-        "count": 5,
-        "uniques": 5
-      },
-      {
         "path": "/netresearch/github-release-skill/compare/v1.7.0...HEAD",
         "title": "/compare/v1.7.0...HEAD",
         "count": 4,
@@ -93,8 +87,8 @@
         "uniques": 2
       },
       {
-        "path": "/netresearch/github-release-skill/compare/v1.6.1...v1.6.2",
-        "title": "/compare/v1.6.1...v1.6.2",
+        "path": "/netresearch/github-release-skill/releases",
+        "title": "/releases",
         "count": 2,
         "uniques": 2
       },
@@ -121,6 +115,12 @@
         "title": "/blob/22782a72010596c603431ca1cbcd748da279daa5/skills/github-release/references/npm-staged-publishing.md",
         "count": 1,
         "uniques": 1
+      },
+      {
+        "path": "/netresearch/github-release-skill/blob/22782a72010596c603431ca1cbcd748da279daa5/skills/github-release/references/supply-chain-security.md",
+        "title": "/blob/22782a72010596c603431ca1cbcd748da279daa5/skills/github-release/references/supply-chain-security.md",
+        "count": 1,
+        "uniques": 1
       }
     ]
   },
@@ -133,7 +133,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 577,
+      "contributions": 582,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -154,7 +154,7 @@
     "packages": 0,
     "url": "https://github.com/netresearch/github-release-skill/network/dependents"
   },
-  "estimated_downstream_reach": 259,
-  "blast_radius": 259,
+  "estimated_downstream_reach": 261,
+  "blast_radius": 261,
   "archived": false
 }

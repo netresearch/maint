@@ -42,7 +42,7 @@
     "release_downloads": 0,
     "contributors": 7,
     "external_contributors": 3,
-    "packagist_downloads": 368670,
+    "packagist_downloads": 368896,
     "ghcr_downloads": 0,
     "dependents_repos": 3,
     "dependents_packages": 0
@@ -53,33 +53,33 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 0,
-    "packagist_downloads": 6376,
+    "packagist_downloads": 6254,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 22,
-    "clones_unique": 19,
-    "views_total": 22,
-    "views_unique": 6,
+    "clones_total": 25,
+    "clones_unique": 22,
+    "views_total": 26,
+    "views_unique": 8,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 13,
-        "uniques": 3
+        "count": 15,
+        "uniques": 4
       }
     ],
     "top_paths": [
+      {
+        "path": "/netresearch/dhl-sdk-api-unified-tracking",
+        "title": "Overview",
+        "count": 8,
+        "uniques": 7
+      },
       {
         "path": "/netresearch/dhl-sdk-api-unified-tracking/blob/main/README.md",
         "title": "/blob/main/README.md",
         "count": 7,
         "uniques": 1
-      },
-      {
-        "path": "/netresearch/dhl-sdk-api-unified-tracking",
-        "title": "Overview",
-        "count": 5,
-        "uniques": 5
       },
       {
         "path": "/netresearch/dhl-sdk-api-unified-tracking/blob/main/LICENSE.md",
@@ -109,6 +109,12 @@
         "path": "/netresearch/dhl-sdk-api-unified-tracking/blob/main/test/Fixture/DateTimeProvider.php",
         "title": "/blob/main/test/Fixture/DateTimeProvider.php",
         "count": 2,
+        "uniques": 1
+      },
+      {
+        "path": "/netresearch/dhl-sdk-api-unified-tracking/issues",
+        "title": "/issues",
+        "count": 1,
         "uniques": 1
       }
     ]
@@ -158,8 +164,8 @@
   ],
   "packagist": {
     "name": "dhl/sdk-api-unified-tracking",
-    "total": 368670,
-    "monthly": 6376,
+    "total": 368896,
+    "monthly": 6254,
     "daily": 209,
     "url": "https://packagist.org/packages/dhl/sdk-api-unified-tracking"
   },

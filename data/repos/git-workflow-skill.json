@@ -14,7 +14,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-12-13T11:57:34Z",
-  "pushed_at": "2026-12-02T00:06:24Z",
+  "pushed_at": "2026-12-04T00:07:29Z",
   "updated_at": "2026-12-03T01:22:27Z",
   "composer_name": null,
   "lifetime": {
@@ -22,12 +22,12 @@
     "forks": 16,
     "watchers": 1,
     "network": 16,
-    "open_issues_plus_prs": 2,
-    "commits": 1446,
+    "open_issues_plus_prs": 4,
+    "commits": 1448,
     "issues_open": 1,
     "issues_closed": 32,
-    "prs_open": 1,
-    "prs_merged": 469,
+    "prs_open": 3,
+    "prs_merged": 470,
     "prs_closed_unmerged": 1,
     "issues_total": 33,
     "releases": 77,
@@ -40,29 +40,29 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 260,
+    "commits": 262,
     "issues_opened": 4,
-    "prs_opened": 71,
-    "prs_merged": 72,
+    "prs_opened": 74,
+    "prs_merged": 73,
     "releases": 7,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 10872,
-    "clones_unique": 896,
-    "views_total": 466,
-    "views_unique": 251,
+    "clones_total": 10877,
+    "clones_unique": 892,
+    "views_total": 448,
+    "views_unique": 245,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 190,
-        "uniques": 152
+        "count": 177,
+        "uniques": 145
       },
       {
         "referrer": "github.com",
-        "count": 16,
-        "uniques": 14
+        "count": 14,
+        "uniques": 12
       },
       {
         "referrer": "teams.public.onecdn.static.microsoft",
@@ -76,13 +76,8 @@
       },
       {
         "referrer": "Bing",
-        "count": 3,
-        "uniques": 3
-      },
-      {
-        "referrer": "claude.ai",
-        "count": 1,
-        "uniques": 1
+        "count": 4,
+        "uniques": 4
       },
       {
         "referrer": "qwant.com",
@@ -94,43 +89,37 @@
       {
         "path": "/netresearch/git-workflow-skill",
         "title": "Overview",
-        "count": 258,
-        "uniques": 200
+        "count": 249,
+        "uniques": 196
       },
       {
         "path": "/netresearch/git-workflow-skill/blob/main/skills/git-workflow/SKILL.md",
         "title": "/blob/main/skills/git-workflow/SKILL.md",
-        "count": 49,
-        "uniques": 33
+        "count": 46,
+        "uniques": 31
       },
       {
         "path": "/netresearch/git-workflow-skill/tree/main/skills/git-workflow",
         "title": "/tree/main/skills/git-workflow",
-        "count": 38,
-        "uniques": 30
+        "count": 34,
+        "uniques": 28
       },
       {
         "path": "/netresearch/git-workflow-skill/blob/main/README.md",
         "title": "/blob/main/README.md",
-        "count": 10,
-        "uniques": 2
+        "count": 9,
+        "uniques": 1
+      },
+      {
+        "path": "/netresearch/git-workflow-skill/pulls",
+        "title": "/pulls",
+        "count": 7,
+        "uniques": 5
       },
       {
         "path": "/netresearch/git-workflow-skill/tree/main",
         "title": "/tree/main",
         "count": 7,
-        "uniques": 5
-      },
-      {
-        "path": "/netresearch/git-workflow-skill/tree/main/skills/git-workflow/scripts",
-        "title": "/tree/main/skills/git-workflow/scripts",
-        "count": 7,
-        "uniques": 5
-      },
-      {
-        "path": "/netresearch/git-workflow-skill/pulls",
-        "title": "/pulls",
-        "count": 6,
         "uniques": 5
       },
       {
@@ -140,14 +129,20 @@
         "uniques": 5
       },
       {
-        "path": "/netresearch/git-workflow-skill/blob/main/AGENTS.md",
-        "title": "/blob/main/AGENTS.md",
-        "count": 4,
+        "path": "/netresearch/git-workflow-skill/tree/main/skills/git-workflow/scripts",
+        "title": "/tree/main/skills/git-workflow/scripts",
+        "count": 6,
         "uniques": 4
       },
       {
-        "path": "/netresearch/git-workflow-skill/tree/main/commands",
-        "title": "/tree/main/commands",
+        "path": "/netresearch/git-workflow-skill/releases/tag/v1.44.0",
+        "title": "/releases/tag/v1.44.0",
+        "count": 5,
+        "uniques": 4
+      },
+      {
+        "path": "/netresearch/git-workflow-skill/blob/main/AGENTS.md",
+        "title": "/blob/main/AGENTS.md",
         "count": 4,
         "uniques": 4
       }
@@ -162,7 +157,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 1300,
+      "contributions": 1302,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -203,7 +198,7 @@
     "packages": 0,
     "url": "https://github.com/netresearch/git-workflow-skill/network/dependents"
   },
-  "estimated_downstream_reach": 543,
-  "blast_radius": 543,
+  "estimated_downstream_reach": 544,
+  "blast_radius": 544,
   "archived": false
 }

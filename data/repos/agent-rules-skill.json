@@ -20,7 +20,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-10-18T19:35:16Z",
-  "pushed_at": "2026-11-30T17:25:28Z",
+  "pushed_at": "2026-12-04T00:06:58Z",
   "updated_at": "2026-11-28T23:31:36Z",
   "composer_name": null,
   "lifetime": {
@@ -28,16 +28,16 @@
     "forks": 11,
     "watchers": 1,
     "network": 11,
-    "open_issues_plus_prs": 2,
-    "commits": 582,
-    "issues_open": 1,
+    "open_issues_plus_prs": 5,
+    "commits": 584,
+    "issues_open": 2,
     "issues_closed": 16,
-    "prs_open": 1,
-    "prs_merged": 162,
-    "prs_closed_unmerged": 3,
-    "issues_total": 17,
+    "prs_open": 3,
+    "prs_merged": 163,
+    "prs_closed_unmerged": 4,
+    "issues_total": 18,
     "releases": 66,
-    "release_downloads": 907,
+    "release_downloads": 908,
     "contributors": 6,
     "external_contributors": 0,
     "packagist_downloads": 0,
@@ -46,34 +46,34 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 63,
-    "issues_opened": 0,
-    "prs_opened": 25,
-    "prs_merged": 26,
+    "commits": 65,
+    "issues_opened": 1,
+    "prs_opened": 29,
+    "prs_merged": 27,
     "releases": 4,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3530,
-    "clones_unique": 559,
-    "views_total": 467,
-    "views_unique": 253,
+    "clones_total": 3541,
+    "clones_unique": 543,
+    "views_total": 436,
+    "views_unique": 240,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 144,
-        "uniques": 112
+        "count": 134,
+        "uniques": 102
       },
       {
         "referrer": "github.com",
-        "count": 9,
-        "uniques": 7
+        "count": 12,
+        "uniques": 8
       },
       {
         "referrer": "Bing",
-        "count": 7,
-        "uniques": 6
+        "count": 5,
+        "uniques": 4
       },
       {
         "referrer": "perplexity.ai",
@@ -101,6 +101,11 @@
         "uniques": 1
       },
       {
+        "referrer": "t.me",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "referrer": "teams.public.onecdn.static.microsoft",
         "count": 1,
         "uniques": 1
@@ -110,48 +115,36 @@
       {
         "path": "/netresearch/agent-rules-skill",
         "title": "Overview",
-        "count": 205,
-        "uniques": 163
+        "count": 191,
+        "uniques": 152
       },
       {
         "path": "/netresearch/agent-rules-skill/tree/main/skills/agent-rules",
         "title": "/tree/main/skills/agent-rules",
-        "count": 34,
-        "uniques": 24
+        "count": 31,
+        "uniques": 21
       },
       {
         "path": "/netresearch/agent-rules-skill/blob/main/skills/agent-rules/SKILL.md",
         "title": "/blob/main/skills/agent-rules/SKILL.md",
-        "count": 20,
-        "uniques": 13
+        "count": 18,
+        "uniques": 11
       },
       {
         "path": "/netresearch/agent-rules-skill/blob/main/skills/agent-rules/AGENTS.md",
         "title": "/blob/main/skills/agent-rules/AGENTS.md",
-        "count": 12,
-        "uniques": 10
-      },
-      {
-        "path": "/netresearch/agent-rules-skill/tree/main/skills/agent-rules/references",
-        "title": "/tree/main/skills/agent-rules/references",
-        "count": 7,
-        "uniques": 7
-      },
-      {
-        "path": "/netresearch/agent-rules-skill/blob/main/AGENTS.md",
-        "title": "/blob/main/AGENTS.md",
-        "count": 6,
-        "uniques": 6
-      },
-      {
-        "path": "/netresearch/agent-rules-skill/blob/main/skills/agent-rules/CLAUDE.md",
-        "title": "/blob/main/skills/agent-rules/CLAUDE.md",
-        "count": 6,
-        "uniques": 6
+        "count": 10,
+        "uniques": 8
       },
       {
         "path": "/netresearch/agent-rules-skill/tree/main",
         "title": "/tree/main",
+        "count": 8,
+        "uniques": 5
+      },
+      {
+        "path": "/netresearch/agent-rules-skill/blob/main/skills/agent-rules/CLAUDE.md",
+        "title": "/blob/main/skills/agent-rules/CLAUDE.md",
         "count": 6,
         "uniques": 6
       },
@@ -162,8 +155,20 @@
         "uniques": 5
       },
       {
-        "path": "/netresearch/agent-rules-skill/issues",
-        "title": "/issues",
+        "path": "/netresearch/agent-rules-skill/blob/main/AGENTS.md",
+        "title": "/blob/main/AGENTS.md",
+        "count": 5,
+        "uniques": 5
+      },
+      {
+        "path": "/netresearch/agent-rules-skill/tree/main/scripts",
+        "title": "/tree/main/scripts",
+        "count": 5,
+        "uniques": 5
+      },
+      {
+        "path": "/netresearch/agent-rules-skill/tree/main/skills/agent-rules/references",
+        "title": "/tree/main/skills/agent-rules/references",
         "count": 5,
         "uniques": 5
       }
@@ -178,7 +183,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 491,
+      "contributions": 493,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -214,7 +219,7 @@
     "packages": 0,
     "url": "https://github.com/netresearch/agent-rules-skill/network/dependents"
   },
-  "estimated_downstream_reach": 201,
-  "blast_radius": 201,
+  "estimated_downstream_reach": 203,
+  "blast_radius": 203,
   "archived": false
 }

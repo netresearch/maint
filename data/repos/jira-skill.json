@@ -20,7 +20,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-11-07T10:15:13Z",
-  "pushed_at": "2026-12-02T12:41:53Z",
+  "pushed_at": "2026-12-04T01:52:21Z",
   "updated_at": "2026-11-28T23:31:33Z",
   "composer_name": null,
   "lifetime": {
@@ -28,16 +28,16 @@
     "forks": 26,
     "watchers": 1,
     "network": 26,
-    "open_issues_plus_prs": 3,
-    "commits": 1094,
-    "issues_open": 2,
+    "open_issues_plus_prs": 10,
+    "commits": 1104,
+    "issues_open": 5,
     "issues_closed": 34,
-    "prs_open": 1,
-    "prs_merged": 304,
-    "prs_closed_unmerged": 8,
-    "issues_total": 36,
-    "releases": 86,
-    "release_downloads": 1529,
+    "prs_open": 5,
+    "prs_merged": 307,
+    "prs_closed_unmerged": 9,
+    "issues_total": 39,
+    "releases": 87,
+    "release_downloads": 1537,
     "contributors": 21,
     "external_contributors": 14,
     "packagist_downloads": 0,
@@ -46,24 +46,24 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 96,
-    "issues_opened": 1,
-    "prs_opened": 35,
-    "prs_merged": 35,
-    "releases": 5,
+    "commits": 106,
+    "issues_opened": 4,
+    "prs_opened": 43,
+    "prs_merged": 38,
+    "releases": 6,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 6799,
-    "clones_unique": 879,
-    "views_total": 729,
-    "views_unique": 302,
+    "clones_total": 6927,
+    "clones_unique": 945,
+    "views_total": 756,
+    "views_unique": 323,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 195,
-        "uniques": 153
+        "count": 190,
+        "uniques": 147
       },
       {
         "referrer": "github.com",
@@ -71,19 +71,9 @@
         "uniques": 10
       },
       {
-        "referrer": "teams.public.onecdn.static.microsoft",
-        "count": 10,
-        "uniques": 5
-      },
-      {
         "referrer": "Bing",
-        "count": 6,
-        "uniques": 6
-      },
-      {
-        "referrer": "espace.agir.orange.com",
-        "count": 4,
-        "uniques": 3
+        "count": 8,
+        "uniques": 8
       },
       {
         "referrer": "DuckDuckGo",
@@ -96,6 +86,16 @@
         "uniques": 3
       },
       {
+        "referrer": "espace.agir.orange.com",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "referrer": "teams.public.onecdn.static.microsoft",
+        "count": 2,
+        "uniques": 2
+      },
+      {
         "referrer": "netresearch.github.io",
         "count": 1,
         "uniques": 1
@@ -105,49 +105,49 @@
       {
         "path": "/netresearch/jira-skill",
         "title": "Overview",
-        "count": 259,
-        "uniques": 197
+        "count": 249,
+        "uniques": 190
       },
       {
         "path": "/netresearch/jira-skill/tree/main",
         "title": "/tree/main",
-        "count": 48,
-        "uniques": 20
+        "count": 45,
+        "uniques": 18
       },
       {
         "path": "/netresearch/jira-skill/tree/main/skills",
         "title": "/tree/main/skills",
-        "count": 44,
-        "uniques": 32
+        "count": 43,
+        "uniques": 31
       },
       {
         "path": "/netresearch/jira-skill/blob/main/skills/jira-communication/SKILL.md",
         "title": "/blob/main/skills/jira-communication/SKILL.md",
-        "count": 29,
-        "uniques": 22
+        "count": 31,
+        "uniques": 23
       },
       {
         "path": "/netresearch/jira-skill/tree/main/skills/jira-communication",
         "title": "/tree/main/skills/jira-communication",
-        "count": 26,
-        "uniques": 21
+        "count": 28,
+        "uniques": 23
       },
       {
         "path": "/netresearch/jira-skill/tree/main/skills/jira-syntax",
         "title": "/tree/main/skills/jira-syntax",
-        "count": 21,
-        "uniques": 15
+        "count": 20,
+        "uniques": 14
       },
       {
         "path": "/netresearch/jira-skill/tree/main/scripts",
         "title": "/tree/main/scripts",
         "count": 20,
-        "uniques": 7
+        "uniques": 6
       },
       {
         "path": "/netresearch/jira-skill/blob/main/scripts/detect_jira_issues.py",
         "title": "/blob/main/scripts/detect_jira_issues.py",
-        "count": 16,
+        "count": 17,
         "uniques": 5
       },
       {
@@ -165,15 +165,15 @@
     ]
   },
   "latest_release": {
-    "name": "v5.2.0",
-    "tag_name": "v5.2.0",
-    "published_at": "2026-11-17T12:10:51Z",
-    "url": "https://github.com/netresearch/jira-skill/releases/tag/v5.2.0"
+    "name": "v5.3.0",
+    "tag_name": "v5.3.0",
+    "published_at": "2026-12-04T01:53:05Z",
+    "url": "https://github.com/netresearch/jira-skill/releases/tag/v5.3.0"
   },
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 746,
+      "contributions": 756,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -229,7 +229,7 @@
     "packages": 0,
     "url": "https://github.com/netresearch/jira-skill/network/dependents"
   },
-  "estimated_downstream_reach": 434,
-  "blast_radius": 434,
+  "estimated_downstream_reach": 440,
+  "blast_radius": 440,
   "archived": false
 }

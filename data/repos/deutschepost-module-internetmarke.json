@@ -32,7 +32,7 @@
     "release_downloads": 0,
     "contributors": 3,
     "external_contributors": 3,
-    "packagist_downloads": 251398,
+    "packagist_downloads": 251603,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -43,15 +43,20 @@
     "prs_opened": 0,
     "prs_merged": 0,
     "releases": 1,
-    "packagist_downloads": 5448,
+    "packagist_downloads": 5379,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
     "clones_total": 141,
     "clones_unique": 37,
-    "views_total": 4,
-    "views_unique": 3,
+    "views_total": 6,
+    "views_unique": 4,
     "top_referrers": [
+      {
+        "referrer": "github.com",
+        "count": 1,
+        "uniques": 1
+      },
       {
         "referrer": "jira.netresearch.de",
         "count": 1,
@@ -60,14 +65,20 @@
     ],
     "top_paths": [
       {
+        "path": "/netresearch/deutschepost-module-internetmarke",
+        "title": "Overview",
+        "count": 2,
+        "uniques": 2
+      },
+      {
         "path": "/netresearch/deutschepost-module-internetmarke/issues/6",
         "title": "/issues/6",
         "count": 2,
         "uniques": 1
       },
       {
-        "path": "/netresearch/deutschepost-module-internetmarke",
-        "title": "Overview",
+        "path": "/netresearch/deutschepost-module-internetmarke/issues",
+        "title": "/issues",
         "count": 1,
         "uniques": 1
       },
@@ -104,9 +115,9 @@
   ],
   "packagist": {
     "name": "deutschepost/module-internetmarke",
-    "total": 251398,
-    "monthly": 5448,
-    "daily": 175,
+    "total": 251603,
+    "monthly": 5379,
+    "daily": 185,
     "url": "https://packagist.org/packages/deutschepost/module-internetmarke"
   },
   "ghcr": null,

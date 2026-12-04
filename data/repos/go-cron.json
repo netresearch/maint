@@ -27,7 +27,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-11-25T07:26:55Z",
-  "pushed_at": "2026-12-02T11:21:41Z",
+  "pushed_at": "2026-12-04T00:52:30Z",
   "updated_at": "2026-11-11T07:42:20Z",
   "composer_name": null,
   "lifetime": {
@@ -35,16 +35,16 @@
     "forks": 9,
     "watchers": 3,
     "network": 1708,
-    "open_issues_plus_prs": 16,
+    "open_issues_plus_prs": 18,
     "commits": 1022,
     "issues_open": 12,
     "issues_closed": 207,
-    "prs_open": 4,
+    "prs_open": 6,
     "prs_merged": 273,
     "prs_closed_unmerged": 11,
     "issues_total": 219,
     "releases": 23,
-    "release_downloads": 251,
+    "release_downloads": 252,
     "contributors": 37,
     "external_contributors": 34,
     "packagist_downloads": 0,
@@ -53,29 +53,29 @@
     "dependents_packages": 101
   },
   "recent_30d": {
-    "commits": 248,
-    "issues_opened": 5,
-    "prs_opened": 37,
-    "prs_merged": 33,
+    "commits": 209,
+    "issues_opened": 3,
+    "prs_opened": 38,
+    "prs_merged": 32,
     "releases": 0,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 2248,
-    "clones_unique": 360,
-    "views_total": 575,
-    "views_unique": 93,
+    "clones_total": 2466,
+    "clones_unique": 373,
+    "views_total": 580,
+    "views_unique": 99,
     "top_referrers": [
+      {
+        "referrer": "Google",
+        "count": 30,
+        "uniques": 21
+      },
       {
         "referrer": "github.com",
         "count": 28,
         "uniques": 14
-      },
-      {
-        "referrer": "Google",
-        "count": 26,
-        "uniques": 18
       },
       {
         "referrer": "Bing",
@@ -98,6 +98,11 @@
         "uniques": 1
       },
       {
+        "referrer": "DuckDuckGo",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "referrer": "pkg.go.dev",
         "count": 1,
         "uniques": 1
@@ -112,25 +117,25 @@
       {
         "path": "/netresearch/go-cron/pulls",
         "title": "/pulls",
-        "count": 103,
+        "count": 99,
         "uniques": 4
       },
       {
         "path": "/netresearch/go-cron",
         "title": "Overview",
         "count": 96,
-        "uniques": 45
+        "uniques": 47
       },
       {
         "path": "/netresearch/go-cron/pull/494",
         "title": "/pull/494",
-        "count": 56,
+        "count": 49,
         "uniques": 2
       },
       {
         "path": "/netresearch/go-cron/issues",
         "title": "/issues",
-        "count": 36,
+        "count": 34,
         "uniques": 8
       },
       {
@@ -138,6 +143,12 @@
         "title": "/pull/496",
         "count": 31,
         "uniques": 2
+      },
+      {
+        "path": "/netresearch/go-cron/pull/508",
+        "title": "/pull/508",
+        "count": 13,
+        "uniques": 1
       },
       {
         "path": "/netresearch/go-cron/pull/505",
@@ -152,22 +163,16 @@
         "uniques": 1
       },
       {
-        "path": "/netresearch/go-cron/pull/508",
-        "title": "/pull/508",
+        "path": "/netresearch/go-cron/issues/298",
+        "title": "/issues/298",
         "count": 7,
-        "uniques": 1
+        "uniques": 2
       },
       {
         "path": "/netresearch/go-cron/releases",
         "title": "/releases",
         "count": 6,
         "uniques": 6
-      },
-      {
-        "path": "/netresearch/go-cron/pull/498",
-        "title": "/pull/498",
-        "count": 6,
-        "uniques": 3
       }
     ]
   },

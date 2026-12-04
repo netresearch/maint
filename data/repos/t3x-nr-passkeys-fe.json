@@ -10,7 +10,7 @@
   "homepage": "https://www.netresearch.de/",
   "default_branch": "main",
   "created_at": "2026-03-15T19:35:10Z",
-  "pushed_at": "2026-12-01T17:44:04Z",
+  "pushed_at": "2026-12-03T23:46:19Z",
   "updated_at": "2026-11-12T09:58:11Z",
   "composer_name": "netresearch/nr-passkeys-fe",
   "lifetime": {
@@ -18,11 +18,11 @@
     "forks": 0,
     "watchers": 1,
     "network": 0,
-    "open_issues_plus_prs": 10,
+    "open_issues_plus_prs": 11,
     "commits": 584,
     "issues_open": 10,
     "issues_closed": 6,
-    "prs_open": 0,
+    "prs_open": 1,
     "prs_merged": 115,
     "prs_closed_unmerged": 8,
     "issues_total": 16,
@@ -30,7 +30,7 @@
     "release_downloads": 248,
     "contributors": 4,
     "external_contributors": 0,
-    "packagist_downloads": 7789,
+    "packagist_downloads": 7874,
     "ghcr_downloads": 0,
     "dependents_repos": 0,
     "dependents_packages": 0
@@ -38,25 +38,20 @@
   "recent_30d": {
     "commits": 109,
     "issues_opened": 9,
-    "prs_opened": 23,
+    "prs_opened": 24,
     "prs_merged": 22,
     "releases": 0,
-    "packagist_downloads": 2421,
+    "packagist_downloads": 2340,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 5779,
-    "clones_unique": 348,
-    "views_total": 15,
-    "views_unique": 7,
+    "clones_total": 3450,
+    "clones_unique": 309,
+    "views_total": 12,
+    "views_unique": 6,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "referrer": "extensions.typo3.org",
         "count": 1,
         "uniques": 1
       },
@@ -70,36 +65,18 @@
       {
         "path": "/netresearch/t3x-nr-passkeys-fe",
         "title": "Overview",
-        "count": 9,
-        "uniques": 7
+        "count": 8,
+        "uniques": 6
       },
       {
         "path": "/netresearch/t3x-nr-passkeys-fe/blob/main/AGENTS.md",
         "title": "/blob/main/AGENTS.md",
-        "count": 1,
+        "count": 2,
         "uniques": 1
       },
       {
         "path": "/netresearch/t3x-nr-passkeys-fe/blob/main/CLAUDE.md",
         "title": "/blob/main/CLAUDE.md",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr-passkeys-fe/blob/main/Documentation/Configuration/Index.rst",
-        "title": "/blob/main/Documentation/Configuration/Index.rst",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr-passkeys-fe/blob/main/Documentation/Installation/Index.rst",
-        "title": "/blob/main/Documentation/Installation/Index.rst",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/netresearch/t3x-nr-passkeys-fe/blob/main/Documentation/QuickStart/Index.rst",
-        "title": "/blob/main/Documentation/QuickStart/Index.rst",
         "count": 1,
         "uniques": 1
       },
@@ -141,9 +118,9 @@
   ],
   "packagist": {
     "name": "netresearch/nr-passkeys-fe",
-    "total": 7789,
-    "monthly": 2421,
-    "daily": 71,
+    "total": 7874,
+    "monthly": 2340,
+    "daily": 74,
     "url": "https://packagist.org/packages/netresearch/nr-passkeys-fe"
   },
   "ghcr": null,

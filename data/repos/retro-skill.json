@@ -28,7 +28,7 @@
   "homepage": "https://github.com/netresearch/retro-skill",
   "default_branch": "main",
   "created_at": "2026-05-12T13:08:08Z",
-  "pushed_at": "2026-12-02T12:43:56Z",
+  "pushed_at": "2026-12-04T00:52:41Z",
   "updated_at": "2026-12-01T03:07:22Z",
   "composer_name": null,
   "lifetime": {
@@ -36,12 +36,12 @@
     "forks": 9,
     "watchers": 1,
     "network": 9,
-    "open_issues_plus_prs": 2,
-    "commits": 937,
+    "open_issues_plus_prs": 4,
+    "commits": 939,
     "issues_open": 1,
     "issues_closed": 22,
-    "prs_open": 1,
-    "prs_merged": 268,
+    "prs_open": 3,
+    "prs_merged": 269,
     "prs_closed_unmerged": 10,
     "issues_total": 23,
     "releases": 47,
@@ -54,24 +54,24 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 322,
+    "commits": 303,
     "issues_opened": 6,
-    "prs_opened": 89,
-    "prs_merged": 86,
+    "prs_opened": 87,
+    "prs_merged": 82,
     "releases": 10,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 17718,
-    "clones_unique": 1294,
-    "views_total": 608,
-    "views_unique": 342,
+    "clones_total": 17098,
+    "clones_unique": 1253,
+    "views_total": 593,
+    "views_unique": 331,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 267,
-        "uniques": 196
+        "count": 271,
+        "uniques": 198
       },
       {
         "referrer": "github.com",
@@ -113,38 +113,32 @@
       {
         "path": "/netresearch/retro-skill",
         "title": "Overview",
-        "count": 366,
-        "uniques": 261
+        "count": 364,
+        "uniques": 255
       },
       {
         "path": "/netresearch/retro-skill/blob/main/docs/specs/retro-skill.md",
         "title": "/blob/main/docs/specs/retro-skill.md",
-        "count": 54,
+        "count": 53,
         "uniques": 34
       },
       {
         "path": "/netresearch/retro-skill/blob/main/skills/retro/SKILL.md",
         "title": "/blob/main/skills/retro/SKILL.md",
-        "count": 32,
-        "uniques": 30
+        "count": 30,
+        "uniques": 28
       },
       {
         "path": "/netresearch/retro-skill/tree/main/skills/retro",
         "title": "/tree/main/skills/retro",
-        "count": 20,
-        "uniques": 18
+        "count": 18,
+        "uniques": 16
       },
       {
         "path": "/netresearch/retro-skill/blob/main/README.md",
         "title": "/blob/main/README.md",
         "count": 8,
         "uniques": 4
-      },
-      {
-        "path": "/netresearch/retro-skill/tree/main",
-        "title": "/tree/main",
-        "count": 7,
-        "uniques": 6
       },
       {
         "path": "/netresearch/retro-skill/blob/main/AGENTS.md",
@@ -155,8 +149,14 @@
       {
         "path": "/netresearch/retro-skill/issues",
         "title": "/issues",
-        "count": 5,
-        "uniques": 4
+        "count": 6,
+        "uniques": 5
+      },
+      {
+        "path": "/netresearch/retro-skill/tree/main",
+        "title": "/tree/main",
+        "count": 6,
+        "uniques": 5
       },
       {
         "path": "/netresearch/retro-skill/tree/main/commands",
@@ -181,7 +181,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 866,
+      "contributions": 868,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -232,7 +232,7 @@
     "packages": 0,
     "url": "https://github.com/netresearch/retro-skill/network/dependents"
   },
-  "estimated_downstream_reach": 321,
-  "blast_radius": 321,
+  "estimated_downstream_reach": 322,
+  "blast_radius": 322,
   "archived": false
 }

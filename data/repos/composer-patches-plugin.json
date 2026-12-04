@@ -14,7 +14,7 @@
   "homepage": "",
   "default_branch": "master",
   "created_at": "2014-01-21T20:27:08Z",
-  "pushed_at": "2026-11-21T08:32:32Z",
+  "pushed_at": "2026-12-03T23:45:18Z",
   "updated_at": "2026-10-22T21:21:14Z",
   "composer_name": "netresearch/composer-patches-plugin",
   "lifetime": {
@@ -22,11 +22,11 @@
     "forks": 22,
     "watchers": 12,
     "network": 22,
-    "open_issues_plus_prs": 1,
+    "open_issues_plus_prs": 2,
     "commits": 118,
     "issues_open": 1,
     "issues_closed": 30,
-    "prs_open": 0,
+    "prs_open": 1,
     "prs_merged": 48,
     "prs_closed_unmerged": 10,
     "issues_total": 31,
@@ -34,7 +34,7 @@
     "release_downloads": 0,
     "contributors": 16,
     "external_contributors": 12,
-    "packagist_downloads": 285548,
+    "packagist_downloads": 285639,
     "ghcr_downloads": 0,
     "dependents_repos": 49,
     "dependents_packages": 8
@@ -42,36 +42,30 @@
   "recent_30d": {
     "commits": 1,
     "issues_opened": 0,
-    "prs_opened": 1,
+    "prs_opened": 2,
     "prs_merged": 1,
     "releases": 0,
-    "packagist_downloads": 3060,
+    "packagist_downloads": 2978,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 112,
-    "clones_unique": 55,
-    "views_total": 27,
-    "views_unique": 21,
-    "top_referrers": [
-      {
-        "referrer": "Google",
-        "count": 1,
-        "uniques": 1
-      }
-    ],
+    "clones_total": 104,
+    "clones_unique": 52,
+    "views_total": 26,
+    "views_unique": 20,
+    "top_referrers": [],
     "top_paths": [
       {
         "path": "/netresearch/composer-patches-plugin",
         "title": "Overview",
-        "count": 8,
-        "uniques": 5
+        "count": 7,
+        "uniques": 4
       },
       {
         "path": "/netresearch/composer-patches-plugin/blob/master/README.md",
         "title": "/blob/master/README.md",
-        "count": 3,
-        "uniques": 3
+        "count": 2,
+        "uniques": 2
       },
       {
         "path": "/netresearch/composer-patches-plugin/issues",
@@ -183,9 +177,9 @@
   ],
   "packagist": {
     "name": "netresearch/composer-patches-plugin",
-    "total": 285548,
-    "monthly": 3060,
-    "daily": 125,
+    "total": 285639,
+    "monthly": 2978,
+    "daily": 83,
     "url": "https://packagist.org/packages/netresearch/composer-patches-plugin"
   },
   "ghcr": null,

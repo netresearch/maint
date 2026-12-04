@@ -21,7 +21,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-10-18T08:31:58Z",
-  "pushed_at": "2026-12-03T00:01:43Z",
+  "pushed_at": "2026-12-04T01:26:23Z",
   "updated_at": "2026-11-12T06:17:07Z",
   "composer_name": null,
   "lifetime": {
@@ -29,12 +29,12 @@
     "forks": 1,
     "watchers": 1,
     "network": 1,
-    "open_issues_plus_prs": 1,
-    "commits": 836,
+    "open_issues_plus_prs": 2,
+    "commits": 842,
     "issues_open": 1,
     "issues_closed": 3,
-    "prs_open": 0,
-    "prs_merged": 267,
+    "prs_open": 1,
+    "prs_merged": 270,
     "prs_closed_unmerged": 7,
     "issues_total": 4,
     "releases": 75,
@@ -47,19 +47,19 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 105,
+    "commits": 111,
     "issues_opened": 0,
-    "prs_opened": 41,
-    "prs_merged": 41,
+    "prs_opened": 45,
+    "prs_merged": 44,
     "releases": 6,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 6553,
-    "clones_unique": 446,
-    "views_total": 36,
-    "views_unique": 15,
+    "clones_total": 6254,
+    "clones_unique": 430,
+    "views_total": 31,
+    "views_unique": 14,
     "top_referrers": [
       {
         "referrer": "Google",
@@ -68,8 +68,8 @@
       },
       {
         "referrer": "github.com",
-        "count": 3,
-        "uniques": 3
+        "count": 2,
+        "uniques": 2
       },
       {
         "referrer": "packagist.org",
@@ -81,8 +81,8 @@
       {
         "path": "/netresearch/typo3-testing-skill",
         "title": "Overview",
-        "count": 10,
-        "uniques": 10
+        "count": 9,
+        "uniques": 9
       },
       {
         "path": "/netresearch/typo3-testing-skill/blob/main/skills/typo3-testing/references/accessibility-testing.md",
@@ -99,18 +99,6 @@
       {
         "path": "/netresearch/typo3-testing-skill/tree/main/skills",
         "title": "/tree/main/skills",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/typo3-testing-skill/tree/main/skills/typo3-testing",
-        "title": "/tree/main/skills/typo3-testing",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/netresearch/typo3-testing-skill/tree/main/skills/typo3-testing/scripts",
-        "title": "/tree/main/skills/typo3-testing/scripts",
         "count": 2,
         "uniques": 2
       },
@@ -137,6 +125,18 @@
         "title": "/blob/main/LICENSE-CC-BY-SA-4.0",
         "count": 1,
         "uniques": 1
+      },
+      {
+        "path": "/netresearch/typo3-testing-skill/blob/main/skills/typo3-testing/SKILL.md",
+        "title": "/blob/main/skills/typo3-testing/SKILL.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/netresearch/typo3-testing-skill/blob/main/skills/typo3-testing/references/e2e-testing.md",
+        "title": "/blob/main/skills/typo3-testing/references/e2e-testing.md",
+        "count": 1,
+        "uniques": 1
       }
     ]
   },
@@ -149,17 +149,17 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 709,
+      "contributions": 711,
       "url": "https://github.com/CybotTM"
     },
     {
       "login": "renovate[bot]",
-      "contributions": 60,
+      "contributions": 62,
       "url": "https://github.com/apps/renovate"
     },
     {
       "login": "netresearch-project-bot[bot]",
-      "contributions": 39,
+      "contributions": 41,
       "url": "https://github.com/apps/netresearch-project-bot"
     },
     {
@@ -185,7 +185,7 @@
     "packages": 0,
     "url": "https://github.com/netresearch/typo3-testing-skill/network/dependents"
   },
-  "estimated_downstream_reach": 279,
-  "blast_radius": 279,
+  "estimated_downstream_reach": 282,
+  "blast_radius": 282,
   "archived": false
 }

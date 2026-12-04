@@ -12,7 +12,7 @@
   "homepage": "",
   "default_branch": "main",
   "created_at": "2025-12-23T21:54:50Z",
-  "pushed_at": "2026-12-01T15:15:47Z",
+  "pushed_at": "2026-12-03T23:45:23Z",
   "updated_at": "2026-11-27T18:52:54Z",
   "composer_name": null,
   "lifetime": {
@@ -20,13 +20,13 @@
     "forks": 8,
     "watchers": 1,
     "network": 8,
-    "open_issues_plus_prs": 3,
-    "commits": 240,
+    "open_issues_plus_prs": 2,
+    "commits": 242,
     "issues_open": 1,
     "issues_closed": 0,
-    "prs_open": 2,
-    "prs_merged": 91,
-    "prs_closed_unmerged": 0,
+    "prs_open": 1,
+    "prs_merged": 92,
+    "prs_closed_unmerged": 2,
     "issues_total": 1,
     "releases": 24,
     "release_downloads": 578,
@@ -38,44 +38,49 @@
     "dependents_packages": 0
   },
   "recent_30d": {
-    "commits": 25,
+    "commits": 27,
     "issues_opened": 0,
-    "prs_opened": 13,
-    "prs_merged": 12,
+    "prs_opened": 15,
+    "prs_merged": 13,
     "releases": 0,
     "packagist_downloads": 0,
     "ghcr_downloads": 0
   },
   "traffic_14d": {
-    "clones_total": 3019,
-    "clones_unique": 495,
-    "views_total": 553,
-    "views_unique": 359,
+    "clones_total": 3036,
+    "clones_unique": 555,
+    "views_total": 560,
+    "views_unique": 366,
     "top_referrers": [
       {
         "referrer": "Google",
-        "count": 342,
-        "uniques": 271
+        "count": 340,
+        "uniques": 275
       },
       {
         "referrer": "search.brave.com",
-        "count": 25,
-        "uniques": 14
+        "count": 24,
+        "uniques": 13
       },
       {
         "referrer": "github.com",
-        "count": 20,
-        "uniques": 15
+        "count": 21,
+        "uniques": 16
       },
       {
         "referrer": "Bing",
-        "count": 9,
+        "count": 8,
         "uniques": 6
       },
       {
         "referrer": "yandex.ru",
         "count": 2,
         "uniques": 2
+      },
+      {
+        "referrer": "DuckDuckGo",
+        "count": 2,
+        "uniques": 1
       },
       {
         "referrer": "blog.logrocket.com",
@@ -97,43 +102,43 @@
       {
         "path": "/netresearch/context7-skill",
         "title": "Overview",
-        "count": 443,
-        "uniques": 343
+        "count": 445,
+        "uniques": 352
       },
       {
         "path": "/netresearch/context7-skill/tree/main/skills/context7",
         "title": "/tree/main/skills/context7",
-        "count": 26,
-        "uniques": 19
+        "count": 29,
+        "uniques": 22
       },
       {
         "path": "/netresearch/context7-skill/blob/main/skills/context7/SKILL.md",
         "title": "/blob/main/skills/context7/SKILL.md",
-        "count": 22,
-        "uniques": 17
+        "count": 25,
+        "uniques": 19
       },
       {
         "path": "/netresearch/context7-skill/tree/main/skills/context7/scripts",
         "title": "/tree/main/skills/context7/scripts",
-        "count": 9,
-        "uniques": 8
+        "count": 11,
+        "uniques": 10
       },
       {
         "path": "/netresearch/context7-skill/blob/main/skills/context7/scripts/context7.sh",
         "title": "/blob/main/skills/context7/scripts/context7.sh",
-        "count": 8,
-        "uniques": 7
-      },
-      {
-        "path": "/netresearch/context7-skill/tree/main",
-        "title": "/tree/main",
-        "count": 6,
-        "uniques": 5
+        "count": 10,
+        "uniques": 9
       },
       {
         "path": "/netresearch/context7-skill/tree/main/skills",
         "title": "/tree/main/skills",
         "count": 5,
+        "uniques": 4
+      },
+      {
+        "path": "/netresearch/context7-skill/tree/main",
+        "title": "/tree/main",
+        "count": 4,
         "uniques": 4
       },
       {
@@ -143,14 +148,14 @@
         "uniques": 3
       },
       {
-        "path": "/netresearch/context7-skill/blob/main/docs/ARCHITECTURE.md",
-        "title": "/blob/main/docs/ARCHITECTURE.md",
+        "path": "/netresearch/context7-skill/releases/tag/v1.7.3",
+        "title": "/releases/tag/v1.7.3",
         "count": 3,
         "uniques": 3
       },
       {
-        "path": "/netresearch/context7-skill/releases/tag/v1.7.3",
-        "title": "/releases/tag/v1.7.3",
+        "path": "/netresearch/context7-skill/tree/main/.claude-plugin",
+        "title": "/tree/main/.claude-plugin",
         "count": 3,
         "uniques": 3
       }
@@ -165,7 +170,7 @@
   "top_contributors": [
     {
       "login": "CybotTM",
-      "contributions": 157,
+      "contributions": 159,
       "url": "https://github.com/CybotTM"
     },
     {
@@ -191,7 +196,7 @@
     "packages": 0,
     "url": "https://github.com/netresearch/context7-skill/network/dependents"
   },
-  "estimated_downstream_reach": 108,
-  "blast_radius": 108,
+  "estimated_downstream_reach": 109,
+  "blast_radius": 109,
   "archived": false
 }
