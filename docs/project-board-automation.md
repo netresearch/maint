@@ -4,7 +4,7 @@ This document describes the setup for automatically adding issues and pull reque
 
 ## Overview
 
-New issues and pull requests across Netresearch repositories are automatically added to the organization's project board for tracking and prioritization.
+New issues and pull requests across Lufox repositories are automatically added to the organization's project board for tracking and prioritization.
 
 **Project Board:** https://github.com/orgs/lufox-digital/projects/4
 

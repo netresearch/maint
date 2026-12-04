@@ -35,7 +35,7 @@ const axePath = require.resolve('axe-core/axe.min.js');
 
 const DIST = process.argv[2] ?? 'build';
 // Serve the real project prefix, including absolute assets on the error page.
-const BASE_PATH = new URL(process.env.SITE_URL ?? 'https://netresearch.github.io/maint/').pathname.replace(/\/$/, '');
+const BASE_PATH = new URL(process.env.SITE_URL ?? 'https://lufox-digital.github.io/maint/').pathname.replace(/\/$/, '');
 
 // WCAG 2.1 AA, which is what the pages claim. 'best-practice' is deliberately
 // not included: it flags stylistic preferences, and a gate that fails on those
@@ -269,7 +269,7 @@ async function auditPage(browser, port, route, scheme) {
         id: 'asset-not-served',
         impact: 'critical',
         help: 'Every asset the page requests must be served — an unstyled page passes for the wrong reason',
-        helpUrl: 'https://github.com/netresearch/maint/blob/main/scripts/axe-audit.mjs',
+        helpUrl: 'https://github.com/lufox-digital/maint/blob/main/scripts/axe-audit.mjs',
         nodes: broken.map((entry) => ({ target: [entry], failureSummary: '' })),
       },
     });

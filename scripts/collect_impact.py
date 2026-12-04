@@ -33,7 +33,7 @@ ORG_NAME = os.environ.get("ORG_NAME", "lufox-digital")
 OUTPUT_DIR = Path(os.environ.get("OUTPUT_DIR", "build"))
 CORE_TOKEN = os.environ["GITHUB_TOKEN"]
 TRAFFIC_TOKEN = os.environ.get("IMPACT_DASHBOARD_PAT") or None
-SCRAPE_UA = "netresearch-impact-dashboard/1.0 (+https://github.com/netresearch/maint)"
+SCRAPE_UA = "netresearch-impact-dashboard/1.0 (+https://github.com/lufox-digital/maint)"
 SCRAPE_HEADERS = {"User-Agent": SCRAPE_UA, "Accept": "text/html"}
 
 CONFIG_PATH = Path(os.environ.get(

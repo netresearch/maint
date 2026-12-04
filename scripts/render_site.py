@@ -49,7 +49,7 @@ from site_shell import render_header, render_page_navigation
 
 DASHBOARD = ROOT / "dashboard"
 OUTPUT_DIR = Path(os.environ.get("OUTPUT_DIR", "build"))
-SITE_URL = os.environ.get("SITE_URL", "https://netresearch.github.io/maint/")
+SITE_URL = os.environ.get("SITE_URL", "https://lufox-digital.github.io/maint/")
 COMPANY_URL = "https://www.lufox.de/"
 COMPANY_NAME = "Lufox Digital GmbH"
 

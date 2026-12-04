@@ -22,8 +22,8 @@ STATE_FILE = Path("state/stars-state.json")
 # always carries the full counts; past this many lines the details end in a
 # "+N more" pointer to the run log instead of growing the Matrix event.
 MAX_DIGEST_LINES = 50
-HELP_URL = "https://github.com/netresearch/maint"
-FEED_URL = "https://github.com/netresearch/maint/actions/workflows/star-notifications.yml"
+HELP_URL = "https://github.com/lufox-digital/maint"
+FEED_URL = "https://github.com/lufox-digital/maint/actions/workflows/star-notifications.yml"
 
 # Reuse connections throughout a scan. Keep authenticated API traffic separate
 # from public HTML requests; API credentials remain per-request headers.
