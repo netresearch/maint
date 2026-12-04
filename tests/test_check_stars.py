@@ -346,7 +346,7 @@ def test_deferred_give_up_counts_up_without_touching_the_seen_stars():
     back byte-identical.
     """
     seeded = {
-        "repos": {"netresearch/foo": {"stars": ["alice"], "forks": [], "watchers": [], "dependents": []}},
+        "repos": {"lufox-digital/foo": {"stars": ["alice"], "forks": [], "watchers": [], "dependents": []}},
         "last_run": "2026-08-14T21:00:00",
     }
     code, out, stored = _defer_once(seeded)
@@ -418,6 +418,14 @@ def test_permission_403_is_still_an_autherror():
     assert isinstance(raised, check_stars.AuthError), f"expected AuthError, got {type(raised).__name__}"
     assert slept == [], f"a permission 403 must not be retried at all, slept {slept}"
 
+
+def test_state_of_the_old_organisation_name_is_carried_over():
+    state = {"repos": {"netresearch/a": {"stars": 5}, "netresearch/b": {"stars": 1},
+                       "lufox-digital/b": {"stars": 2}, "someone/c": {"stars": 3}},
+             "last_run": "2026-12-03T00:00:00"}
+    out = check_stars.migrate_renamed_org(state)
+    assert out["repos"] == {"lufox-digital/a": {"stars": 5}, "lufox-digital/b": {"stars": 2},
+                            "someone/c": {"stars": 3}}
 
 if __name__ == "__main__":
     test_empty_repo_returns_no_dependents_without_scraping()

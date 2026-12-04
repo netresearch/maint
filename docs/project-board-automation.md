@@ -6,7 +6,7 @@ This document describes the setup for automatically adding issues and pull reque
 
 New issues and pull requests across Netresearch repositories are automatically added to the organization's project board for tracking and prioritization.
 
-**Project Board:** https://github.com/orgs/netresearch/projects/4
+**Project Board:** https://github.com/orgs/lufox-digital/projects/4
 
 ## Components
 
@@ -14,7 +14,7 @@ New issues and pull requests across Netresearch repositories are automatically a
 
 The organization uses GitHub Projects (new) for tracking work across repositories.
 
-**Setup location:** https://github.com/orgs/netresearch/projects
+**Setup location:** https://github.com/orgs/lufox-digital/projects
 
 ### 2. GitHub App: Netresearch Project Bot
 
@@ -91,12 +91,12 @@ jobs:
               with:
                   app-id: ${{ secrets.PROJECT_APP_ID }}
                   private-key: ${{ secrets.PROJECT_APP_PRIVATE_KEY }}
-                  owner: netresearch
+                  owner: lufox-digital
 
             - name: Add to project
               uses: actions/add-to-project@v1.0.2
               with:
-                  project-url: https://github.com/orgs/netresearch/projects/4
+                  project-url: https://github.com/orgs/lufox-digital/projects/4
                   github-token: ${{ steps.app-token.outputs.token }}
 ```
 

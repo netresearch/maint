@@ -56,7 +56,7 @@ The digest's first line stays visible and counts the new stars, forks and depend
 
 Automatically adds new issues and pull requests to the Netresearch TYPO3 project board.
 
-**Project Board:** https://github.com/orgs/netresearch/projects/4
+**Project Board:** https://github.com/orgs/lufox-digital/projects/4
 
 **Documentation:** [docs/project-board-automation.md](docs/project-board-automation.md)
 
@@ -101,7 +101,7 @@ The config combines two mechanisms:
 
 **After a merge:** a merge to `main` does not redeploy the dashboard; the build
 runs only on the schedule and on a manual dispatch. Run
-`gh workflow run impact-dashboard.yml --repo netresearch/maint --ref main` or
+`gh workflow run impact-dashboard.yml --repo lufox-digital/maint --ref main` or
 wait for the next daily run at 03:00 UTC. Check the live page only after that
 run and the `pages-build-deployment` run it triggers on `gh-pages` have both
 finished. Publication uses `keep_files: true`, so a page the build no longer
@@ -282,7 +282,7 @@ System reset, blocked storage, native NoJS navigation and short viewports.
 To publish UI changes using the existing measured snapshot, skip only collection:
 
 ```bash
-gh workflow run impact-dashboard.yml --repo netresearch/maint --ref main -f collect_metrics=false
+gh workflow run impact-dashboard.yml --repo lufox-digital/maint --ref main -f collect_metrics=false
 ```
 
 This manual mode seeds the data and historical pages from `gh-pages`, then runs
