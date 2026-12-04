@@ -1,6 +1,6 @@
 # netresearch/maint
 
-Organization maintenance and automation tasks for the Netresearch GitHub organization.
+Organization maintenance and automation tasks for the Lufox GitHub organization.
 
 ## Workflows
 
@@ -97,7 +97,7 @@ The config combines two mechanisms:
 
 **Manual trigger:** Yes (via Actions tab → "Run workflow")
 
-**URL:** `https://netresearch.github.io/maint/` (once GitHub Pages is enabled on the `gh-pages` branch).
+**URL:** `https://lufox-digital.github.io/maint/` (once GitHub Pages is enabled on the `gh-pages` branch).
 
 **After a merge:** a merge to `main` does not redeploy the dashboard; the build
 runs only on the schedule and on a manual dispatch. Run
@@ -269,7 +269,7 @@ that shape.
 
 ## Shared navigation
 
-`shared/site-shell/` vendors the common Netresearch header source. The renderer
+`shared/site-shell/` vendors the common Lufox header source. The renderer
 uses its Python interface and publishes matching CSS, JavaScript and the
 authentic symbol under `assets/site-shell/`. The early inline bootstrap applies
 System, Light or Dark before styles load. `navigation.js` only updates chart

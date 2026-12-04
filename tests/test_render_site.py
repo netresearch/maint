@@ -187,7 +187,7 @@ def test_citation_and_dataset_resolve_to_existing_immutable_snapshot(rendered, p
     root, renderer = rendered
     soup = BeautifulSoup((root / prefix / "index.html").read_text(), "html.parser")
     key = renderer.archive_key(json.loads((root / "data/latest.json").read_text()))
-    archive = f"https://netresearch.github.io/maint/{prefix}snapshot/{key}/"
+    archive = f"https://lufox-digital.github.io/maint/{prefix}snapshot/{key}/"
     assert archive in soup.select_one("#citation-text").get_text()
     assert (root / prefix / f"snapshot/{key}/index.html").is_file()
     archived = BeautifulSoup((root / prefix / f"snapshot/{key}/index.html").read_text(), "html.parser")
@@ -219,13 +219,13 @@ def test_two_runs_on_same_day_preserve_cited_html_and_json(rendered):
 
 def test_legacy_metadata_migration_preserves_figures_and_collection_date(rendered):
     root, renderer = rendered
-    legacy_url = "https://netresearch.github.io/maint/snapshot/2026-10-24/"
+    legacy_url = "https://lufox-digital.github.io/maint/snapshot/2026-10-24/"
     soup = BeautifulSoup((root / "snapshot/2026-10-24/index.html").read_text(), "html.parser")
     script = soup.select_one('script[type="application/ld+json"]')
     payload = json.loads(script.string)
     dataset = next(node for node in payload["@graph"] if node["@type"] == "Dataset")
     dataset["url"] = legacy_url
-    dataset["distribution"] = [{"@type": "DataDownload", "contentUrl": "https://netresearch.github.io/maint/data/latest.json"}]
+    dataset["distribution"] = [{"@type": "DataDownload", "contentUrl": "https://lufox-digital.github.io/maint/data/latest.json"}]
     original_date = dataset["dateModified"]
     script.string = json.dumps(payload)
     soup.select_one("#copy-citation").string = "<built-in method copy of dict object>"

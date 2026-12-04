@@ -151,17 +151,17 @@ async function checkGlobalDestinations(page, issues) {
       .map((nav) => [...nav.querySelectorAll('.nr-shell-link')].map((link) => link.href)),
   }));
   const expected = state.lang === 'de' ? [
-    'https://netresearch.github.io/de/',
-    'https://netresearch.github.io/de/projekte/',
-    'https://netresearch.github.io/modularer-ki-stack-page/',
-    'https://netresearch.github.io/claude-code-marketplace/de/',
-    'https://netresearch.github.io/maint/de/',
+    'https://lufox-digital.github.io/de/',
+    'https://lufox-digital.github.io/de/projekte/',
+    'https://lufox-digital.github.io/modularer-ki-stack-page/',
+    'https://lufox-digital.github.io/claude-code-marketplace/de/',
+    'https://lufox-digital.github.io/maint/de/',
   ] : [
-    'https://netresearch.github.io/',
-    'https://netresearch.github.io/projects/',
-    'https://netresearch.github.io/modularer-ki-stack-page/en/',
-    'https://netresearch.github.io/claude-code-marketplace/en/',
-    'https://netresearch.github.io/maint/',
+    'https://lufox-digital.github.io/',
+    'https://lufox-digital.github.io/projects/',
+    'https://lufox-digital.github.io/modularer-ki-stack-page/en/',
+    'https://lufox-digital.github.io/claude-code-marketplace/en/',
+    'https://lufox-digital.github.io/maint/',
   ];
   if (!['de', 'en'].includes(state.lang) || state.menus.length !== 2
       || state.menus.some((links) => links.join() !== expected.join())) {

@@ -22,7 +22,7 @@ from check_contact_links import check_contact_links  # noqa: E402
 
 OUTPUT_DIR = Path(os.environ.get("OUTPUT_DIR", "build"))
 MAX_SNAPSHOT_AGE_DAYS = 3
-SITE_URL = os.environ.get("SITE_URL", "https://netresearch.github.io/maint/")
+SITE_URL = os.environ.get("SITE_URL", "https://lufox-digital.github.io/maint/")
 
 errors: list[str] = []
 warnings: list[str] = []
@@ -148,7 +148,7 @@ def main() -> int:
     for page in pages:
         html = page.read_text(encoding="utf-8")
         for match in re.findall(r'<(?:script|link)[^>]+(?:src|href)="(https?://[^"]+)"', html):
-            if not match.startswith("https://netresearch.github.io/"):
+            if not match.startswith("https://lufox-digital.github.io/"):
                 errors.append(
                     f"{page.relative_to(OUTPUT_DIR).as_posix()}: loads a third-party asset: {match}"
                 )
