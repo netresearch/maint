@@ -89,7 +89,7 @@ p{{margin:0;max-width:1056px;color:#3D4048}}
 footer{{position:absolute;bottom:0;left:0;width:100%;height:58px;background:#15171C;color:#F5F3EE;display:flex;align-items:center;justify-content:space-between;padding:0 72px;font-size:20px}}
 </style><header><img src="{logo}" alt="Lufox Digital GmbH"><span>Open Source</span></header>
 <main><div class="eyebrow" data-fit>Open Source · Lufox</div><h1 data-fit>{html.escape(title)}</h1><p data-fit>{html.escape(subtitle)}</p></main>
-<footer><span>Lufox Digital GmbH</span><span>netresearch.github.io/maint</span></footer></html>"""
+<footer><span>Lufox Digital GmbH</span><span>lufox-digital.github.io/maint</span></footer></html>"""
 
 
 def main() -> None:
